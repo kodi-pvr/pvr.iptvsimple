@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "PO-Revision-Date: 2026-11-02 18:30+0000\n"
 "Last-Translator: Michal Várady <miko.vaji@gmail.com>\n"
@@ -449,6 +449,41 @@ msgctxt "#30080"
 msgid "Interval for check"
 msgstr "Interval kontroly"
 
+#. label-option: General - m3uPathType
+msgctxt "#30081"
+msgid "Xtream Codes login"
+msgstr ""
+
+#. label: General - xtreamServer
+msgctxt "#30082"
+msgid "Server URL"
+msgstr ""
+
+#. label: General - xtreamUsername
+msgctxt "#30083"
+msgid "Username"
+msgstr ""
+
+#. label: General - xtreamPassword
+msgctxt "#30084"
+msgid "Password"
+msgstr ""
+
+#. label: General - xtreamStreamFormat
+msgctxt "#30085"
+msgid "Stream format"
+msgstr ""
+
+#. label-option: General - xtreamStreamFormat
+msgctxt "#30086"
+msgid "MPEG-TS"
+msgstr ""
+
+#. label-option: General - xtreamStreamFormat
+msgctxt "#30087"
+msgid "HLS"
+msgstr ""
+
 # empty strings from id 30075 to 30099
 #. label-category: catchup
 #. label-group: Catchup - Catchup
@@ -698,8 +733,8 @@ msgstr "Obecná nastavení potřebná pro fungování doplňku."
 
 #. help: General - m3uPathType
 msgctxt "#30601"
-msgid "Select where to find the M3U resource. The options are: [B]Local path[/B] - A path to an M3U file whether it be on the device or the local network; [B]Remote path[/B] - A URL specifying the location of the M3U file."
-msgstr "Vyberte místo, kde se má zdroj M3U nacházet. Na výběr jsou tyto možnosti: [B]Místní cesta[/B] - cesta k souboru M3U, ať už v zařízení nebo v místní síti; [B]Vzdálená cesta[/B] - adresa URL určující umístění souboru M3U."
+msgid "Select where to find the M3U resource. The options are: [B]Local path[/B] - A path to an M3U file whether it be on the device or the local network; [B]Remote path[/B] - A URL specifying the location of the M3U file; [B]Xtream Codes login[/B] - Load the live channels of an Xtream Codes account using its server URL, username and password. Xtream Codes channels are handled as an M3U playlist, so settings that mention M3U apply to them too."
+msgstr ""
 
 #. help: General - m3uPath
 msgctxt "#30602"
@@ -849,6 +884,26 @@ msgstr "Doba čekání při kontrole platného souboru M3U před vypršením ča
 msgctxt "#30629"
 msgid "When checking for a valid M3U file, the length of time to wait between attempts. Note that a valid file will only be checked for on startup and once a valid file is found all checks stop."
 msgstr "Doba čekání mezi pokusy při kontrole platného souboru M3U. Platný soubor se kontroluje pouze při spuštění a po nalezení platného souboru se všechny kontroly zastaví."
+
+#. help: General - xtreamServer
+msgctxt "#30630"
+msgid "If location is [B]Xtream Codes login[/B] this setting must contain the server URL given by the provider, e.g. http://example.com:8080."
+msgstr ""
+
+#. help: General - xtreamUsername
+msgctxt "#30631"
+msgid "If location is [B]Xtream Codes login[/B] this setting must contain the account username."
+msgstr ""
+
+#. help: General - xtreamPassword
+msgctxt "#30632"
+msgid "If location is [B]Xtream Codes login[/B] this setting must contain the account password."
+msgstr ""
+
+#. help: General - xtreamStreamFormat
+msgctxt "#30633"
+msgid "The stream format to request for channels and catchup. [B]MPEG-TS[/B] is supported by most providers; [B]HLS[/B] may be needed if the provider does not allow MPEG-TS for the account."
+msgstr ""
 
 # empty strings from id 30627 to 30639
 #. help info - Channel Logos
@@ -1118,3 +1173,7 @@ msgstr "Vybere, jak se má v cestě použít název skupiny M3U. Použije se pou
 msgctxt "#30806"
 msgid "Force the full playlist to be media, regardless of what tags are present.  Since the introduction of multiple instances for PVR add-ons this option can be useful."
 msgstr "Považuje celý seznam M3U za média bez ohledu na přítomné značky. Od zavedení více instancí doplňků PVR může být tato volba užitečná."
+
+#~ msgctxt "#30601"
+#~ msgid "Select where to find the M3U resource. The options are: [B]Local path[/B] - A path to an M3U file whether it be on the device or the local network; [B]Remote path[/B] - A URL specifying the location of the M3U file."
+#~ msgstr "Vyberte místo, kde se má zdroj M3U nacházet. Na výběr jsou tyto možnosti: [B]Místní cesta[/B] - cesta k souboru M3U, ať už v zařízení nebo v místní síti; [B]Vzdálená cesta[/B] - adresa URL určující umístění souboru M3U."
