@@ -4,7 +4,7 @@ variables:
 trigger:
   branches:
     include:
-    - Piers
+    - Q
     - releases/*
   paths:
     include:
