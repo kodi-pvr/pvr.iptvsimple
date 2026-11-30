@@ -1,3 +1,6 @@
+23.0.0
+- Initial Kodi v23 Q release
+
 v22.7.0
 - Added Xtream Codes login as a playlist location
 
