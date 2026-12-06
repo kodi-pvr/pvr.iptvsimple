@@ -12,7 +12,13 @@
 #include "utilities/WebUtils.h"
 
 #include <algorithm>
+#include <chrono>
+#include <cstdlib>
 #include <map>
+#include <mutex>
+#include <thread>
+#include <utility>
+#include <vector>
 
 #include <kodi/tools/StringUtils.h>
 #include <nlohmann/json.hpp>
@@ -25,15 +31,7 @@ using json = nlohmann::json;
 namespace
 {
 
-std::string GetBaseUrl(const std::shared_ptr<InstanceSettings>& settings)
-{
-  std::string baseUrl = settings->GetXtreamServer();
-  StringUtils::Trim(baseUrl);
-  StringUtils::TrimRight(baseUrl, "/");
-  if (baseUrl.find("://") == std::string::npos)
-    baseUrl = HTTP_PREFIX + baseUrl;
-  return baseUrl;
-}
+constexpr int CONNECTION_WAIT_SECS = 10;
 
 // Anything built with the login is kept out of the log
 std::string GetCredentialsQuery(const std::shared_ptr<InstanceSettings>& settings)
@@ -95,22 +93,137 @@ bool GetJson(const std::string& url, json& result)
 
 } // unnamed namespace
 
+std::string XtreamCodes::NormaliseServer(std::string server)
+{
+  StringUtils::Trim(server);
+  StringUtils::TrimRight(server, "/");
+  if (server.find("://") == std::string::npos)
+    server = HTTP_PREFIX + server;
+  return server;
+}
+
+std::vector<std::string> XtreamCodes::GetServers(const std::shared_ptr<InstanceSettings>& settings)
+{
+  std::vector<std::string> servers{NormaliseServer(settings->GetXtreamServer())};
+  for (std::string backup : StringUtils::Split(settings->GetXtreamBackupServers(), ","))
+  {
+    StringUtils::Trim(backup);
+    if (backup.empty())
+      continue;
+    backup = NormaliseServer(backup);
+    if (std::find(servers.begin(), servers.end(), backup) == servers.end())
+      servers.emplace_back(backup);
+  }
+  return servers;
+}
+
+std::string XtreamCodes::GetBaseUrl(const std::shared_ptr<InstanceSettings>& settings)
+{
+  const std::vector<std::string> servers = GetServers(settings);
+  std::lock_guard<std::mutex> lock(m_activeServerMutex);
+  auto it = m_activeServers.find(settings.get());
+  if (it != m_activeServers.end() && it->second.first == servers)
+    return it->second.second;
+  return servers.front();
+}
+
+void XtreamCodes::SetActiveServer(const std::shared_ptr<InstanceSettings>& settings, const std::string& server)
+{
+  std::vector<std::string> servers = GetServers(settings);
+  std::lock_guard<std::mutex> lock(m_activeServerMutex);
+  m_activeServers[settings.get()] = {std::move(servers), server};
+}
+
+std::vector<std::string> XtreamCodes::GetServersToTry(const std::shared_ptr<InstanceSettings>& settings)
+{
+  std::vector<std::string> servers = GetServers(settings);
+  auto active = std::find(servers.begin(), servers.end(), GetBaseUrl(settings));
+  if (active != servers.end())
+    std::rotate(servers.begin(), active, active + 1);
+  return servers;
+}
+
+std::string XtreamCodes::GetApiUrl(const std::shared_ptr<InstanceSettings>& settings, const std::string& server)
+{
+  return server + "/player_api.php?" + GetCredentialsQuery(settings);
+}
+
 std::string XtreamCodes::GetApiUrl(const std::shared_ptr<InstanceSettings>& settings)
 {
-  return GetBaseUrl(settings) + "/player_api.php?" + GetCredentialsQuery(settings);
+  return GetApiUrl(settings, GetBaseUrl(settings));
+}
+
+bool XtreamCodes::SelectReachableServer(const std::shared_ptr<InstanceSettings>& settings, int connectionTimeoutSecs)
+{
+  const std::vector<std::string> servers = GetServers(settings);
+  if (servers.size() < 2)
+    return false;
+
+  for (const auto& server : GetServersToTry(settings))
+  {
+    if (WebUtils::Check(GetApiUrl(settings, server), connectionTimeoutSecs))
+    {
+      if (server != GetBaseUrl(settings))
+        Logger::Log(LEVEL_INFO, "%s - Switching to Xtream Codes server '%s'", __FUNCTION__, server.c_str());
+      SetActiveServer(settings, server);
+      return true;
+    }
+  }
+  return false;
+}
+
+void XtreamCodes::WaitForFreeConnection(const std::shared_ptr<InstanceSettings>& settings)
+{
+  const std::string apiUrl = GetApiUrl(settings);
+
+  for (int waitedSecs = 0; waitedSecs <= CONNECTION_WAIT_SECS; ++waitedSecs)
+  {
+    json account;
+    if (!GetJson(apiUrl, account))
+      return;
+
+    const json& userInfo = GetField(account, "user_info");
+    const int activeConnections = std::atoi(GetString(userInfo, "active_cons").c_str());
+    const int maxConnections = std::atoi(GetString(userInfo, "max_connections").c_str());
+    if (maxConnections <= 0 || activeConnections < maxConnections)
+    {
+      if (waitedSecs > 0)
+        Logger::Log(LEVEL_INFO, "%s - A connection was free after %d s", __FUNCTION__, waitedSecs);
+      return;
+    }
+
+    if (waitedSecs == 0)
+      Logger::Log(LEVEL_INFO, "%s - Account is using %d of %d connections, waiting for one to close",
+                  __FUNCTION__, activeConnections, maxConnections);
+    if (waitedSecs < CONNECTION_WAIT_SECS)
+      std::this_thread::sleep_for(std::chrono::seconds(1));
+  }
+
+  Logger::Log(LEVEL_WARNING, "%s - Account still at its connection limit after %d s, opening the stream anyway",
+              __FUNCTION__, CONNECTION_WAIT_SECS);
 }
 
 bool XtreamCodes::GetPlaylist(const std::shared_ptr<InstanceSettings>& settings, std::string& playlist)
 {
-  const std::string baseUrl = GetBaseUrl(settings);
-  const std::string apiUrl = GetApiUrl(settings);
-
+  const std::vector<std::string> servers = GetServers(settings);
+  std::string baseUrl;
   json account;
-  if (!GetJson(apiUrl, account))
+  for (const auto& server : GetServersToTry(settings))
   {
-    Logger::Log(LEVEL_ERROR, "%s - Unable to contact Xtream Codes server '%s'", __FUNCTION__, baseUrl.c_str());
-    return false;
+    if (GetJson(GetApiUrl(settings, server), account))
+    {
+      baseUrl = server;
+      break;
+    }
+    Logger::Log(LEVEL_ERROR, "%s - Unable to contact Xtream Codes server '%s'", __FUNCTION__, server.c_str());
   }
+  if (baseUrl.empty())
+    return false;
+
+  if (baseUrl != servers.front())
+    Logger::Log(LEVEL_INFO, "%s - Using backup Xtream Codes server '%s'", __FUNCTION__, baseUrl.c_str());
+  SetActiveServer(settings, baseUrl);
+  const std::string apiUrl = GetApiUrl(settings, baseUrl);
 
   const json& userInfo = GetField(account, "user_info");
   if (GetString(userInfo, "auth") != "1")
