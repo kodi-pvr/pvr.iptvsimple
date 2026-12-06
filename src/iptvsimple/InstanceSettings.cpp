@@ -33,6 +33,7 @@ void InstanceSettings::ReadSettings()
   m_instance.CheckInstanceSettingString("m3uPath", m_m3uPath);
   m_instance.CheckInstanceSettingString("m3uUrl", m_m3uUrl);
   m_instance.CheckInstanceSettingString("xtreamServer", m_xtreamServer);
+  m_instance.CheckInstanceSettingString("xtreamBackupServers", m_xtreamBackupServers);
   m_instance.CheckInstanceSettingString("xtreamUsername", m_xtreamUsername);
   m_instance.CheckInstanceSettingString("xtreamPassword", m_xtreamPassword);
   m_instance.CheckInstanceSettingEnum<XtreamStreamFormat>("xtreamStreamFormat", m_xtreamStreamFormat);
@@ -191,6 +192,8 @@ ADDON_STATUS InstanceSettings::SetSetting(const std::string& settingName, const 
     return SetStringSetting<ADDON_STATUS>(settingName, settingValue, m_m3uUrl, ADDON_STATUS_OK, ADDON_STATUS_OK);
   else if (settingName == "xtreamServer")
     return SetStringSetting<ADDON_STATUS>(settingName, settingValue, m_xtreamServer, ADDON_STATUS_OK, ADDON_STATUS_OK);
+  else if (settingName == "xtreamBackupServers")
+    return SetStringSetting<ADDON_STATUS>(settingName, settingValue, m_xtreamBackupServers, ADDON_STATUS_OK, ADDON_STATUS_OK);
   else if (settingName == "xtreamUsername")
     return SetSecretSetting<ADDON_STATUS>(settingName, settingValue, m_xtreamUsername, ADDON_STATUS_OK, ADDON_STATUS_OK);
   else if (settingName == "xtreamPassword")

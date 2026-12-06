@@ -61,6 +61,17 @@
           </dependencies>
           <control type="edit" format="string" />
         </setting>
+        <setting id="xtreamBackupServers" type="string" parent="m3uPathType" label="30088" help="30634">
+          <level>0</level>
+          <default></default>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <dependencies>
+            <dependency type="visible" setting="m3uPathType" operator="is">2</dependency>
+          </dependencies>
+          <control type="edit" format="string" />
+        </setting>
         <setting id="xtreamUsername" type="string" parent="m3uPathType" label="30083" help="30631">
           <level>0</level>
           <default></default>

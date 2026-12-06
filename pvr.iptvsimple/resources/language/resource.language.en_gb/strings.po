@@ -484,7 +484,12 @@ msgctxt "#30087"
 msgid "HLS"
 msgstr ""
 
-#empty strings from id 30088 to 30099
+#. label: General - xtreamBackupServers
+msgctxt "#30088"
+msgid "Backup servers"
+msgstr ""
+
+#empty strings from id 30089 to 30099
 
 #. label-category: catchup
 #. label-group: Catchup - Catchup
@@ -913,7 +918,12 @@ msgctxt "#30633"
 msgid "The stream format to request for channels and catchup. [B]MPEG-TS[/B] is supported by most providers; [B]HLS[/B] may be needed if the provider does not allow MPEG-TS for the account."
 msgstr ""
 
-#empty strings from id 30634 to 30639
+#. help: General - xtreamBackupServers
+msgctxt "#30634"
+msgid "Other server URLs for the same account given by the provider, separated by commas. If the server in use can't be reached, the first one that answers is used instead."
+msgstr ""
+
+#empty strings from id 30635 to 30639
 
 #. help info - Channel Logos
 
