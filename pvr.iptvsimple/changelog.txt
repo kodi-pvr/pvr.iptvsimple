@@ -3,6 +3,8 @@
 
 v22.7.0
 - Added Xtream Codes login as a playlist location
+- Added option to reload when local M3U/XMLTV files change
+- Updated translations
 
 v22.6.5
 - Updated zlib from 1.3.1 to 1.3.2
