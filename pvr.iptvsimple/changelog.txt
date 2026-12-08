@@ -1,3 +1,8 @@
+v23.0.1
+- Fixed a shutdown race between the destructor and the connection manager thread
+- Fixed a missing lock on connect that could leave the channel list empty
+- Triggered channel, group, provider, recording and EPG updates after the initial load
+
 23.0.0
 - Initial Kodi v23 Q release
 
