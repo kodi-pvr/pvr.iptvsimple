@@ -1,3 +1,8 @@
+v22.7.1
+- Fixed a shutdown race between the destructor and the connection manager thread
+- Fixed a missing lock on connect that could leave the channel list empty
+- Triggered channel, group, provider, recording and EPG updates after the initial load
+
 v22.7.0
 - Added Xtream Codes login as a playlist location
 
