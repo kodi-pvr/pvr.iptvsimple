@@ -1,3 +1,7 @@
+v23.1.0
+- Added catchup mode "resolver" to fetch catch-up stream properties at playback time
+- Fixed catch-up state staying active after switching to a live channel
+
 v23.0.2
 - Added backup servers for Xtream Codes logins
 - Wait for a free connection before opening an Xtream Codes stream
