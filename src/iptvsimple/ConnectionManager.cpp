@@ -164,6 +164,11 @@ void ConnectionManager::Process()
         Logger::Log(LogLevel::LEVEL_ERROR, "%s - unable to connect to: %s", __func__, url.c_str());
       SetState(PVR_CONNECTION_STATE_SERVER_UNREACHABLE);
 
+      // The next check reconnects through a backup server if one answers
+      if (m_settings->GetM3UPathType() == PathType::XTREAM_CODES &&
+          XtreamCodes::SelectReachableServer(m_settings, tcpTimeout))
+        continue;
+
       // Retry a few times with a short interval, after that with the default timeout
       if (++retryAttempt <= FAST_RECONNECT_ATTEMPTS)
         SteppedSleep(fastReconnectIntervalMs);
