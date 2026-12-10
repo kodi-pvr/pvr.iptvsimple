@@ -5,9 +5,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2025-07-28 01:37+0000\n"
+"PO-Revision-Date: 2026-12-09 08:17+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-iptvsimple/ca_es/>\n"
 "Language: ca_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi PVR addon for IPTV support."
@@ -43,7 +43,7 @@ msgstr "Ubicació"
 #. label-option: General - genresPathType
 msgctxt "#30001"
 msgid "Local path (includes local network)"
-msgstr ""
+msgstr "Camí local (inclou la xarxa local)"
 
 #. label-option: General - m3uPathType
 #. label-option: General - epgPathType
@@ -51,7 +51,7 @@ msgstr ""
 #. label-option: General - genresPathType
 msgctxt "#30002"
 msgid "Remote path (Internet address)"
-msgstr ""
+msgstr "Camí remot (adreça d'Internet)"
 
 #. label-option: General - m3uRefreshMode
 msgctxt "#30003"
@@ -61,32 +61,32 @@ msgstr "Inhabilitat"
 #. label-option: General - m3uRefreshMode
 msgctxt "#30004"
 msgid "Repeated refresh"
-msgstr ""
+msgstr "Actualització periòdica"
 
 #. label-option: General - m3uRefreshMode
 msgctxt "#30005"
 msgid "Once per day"
-msgstr ""
+msgstr "Un cop al dia"
 
 #. label-group: General - Providers
 msgctxt "#30006"
 msgid "Providers"
-msgstr ""
+msgstr "Proveïdors"
 
 #. label: Channels - defaultProviderName
 msgctxt "#30007"
 msgid "Default provider name"
-msgstr ""
+msgstr "Nom del proveïdor predeterminat"
 
 #. label: Channels - enableProviderMappings
 msgctxt "#30008"
 msgid "Enable provider mapping"
-msgstr ""
+msgstr "Habilita l'assignació de proveïdors"
 
 #. label: Channels - providerMappingFile
 msgctxt "#30009"
 msgid "Provider name mapping file"
-msgstr ""
+msgstr "Fitxer d'assignació de noms de proveïdors"
 
 #. label-category: general
 #. label-group: General - General
@@ -97,42 +97,42 @@ msgstr "General"
 #. label: General - m3uPath
 msgctxt "#30011"
 msgid "M3U playlist path"
-msgstr ""
+msgstr "Camí de la llista de reproducció M3U"
 
 #. label: General - m3uUrl
 msgctxt "#30012"
 msgid "M3U playlist URL"
-msgstr ""
+msgstr "URL de la llista de reproducció M3U"
 
 #. label: General - startNum
 msgctxt "#30013"
 msgid "Start channel number"
-msgstr ""
+msgstr "Número de canal inicial"
 
 #. label: General - numberByOrder
 msgctxt "#30014"
 msgid "Only number by channel order in M3U"
-msgstr ""
+msgstr "Numera només per l'ordre dels canals al M3U"
 
 #. label: General - m3uRefreshMode
 msgctxt "#30015"
 msgid "Auto refresh mode"
-msgstr ""
+msgstr "Mode d'actualització automàtica"
 
 #. label: General - m3uRefreshIntervalMins
 msgctxt "#30016"
 msgid "Refresh interval"
-msgstr ""
+msgstr "Interval d'actualització"
 
 #. label: General - m3uRefreshHour
 msgctxt "#30017"
 msgid "Refresh hour (24h)"
-msgstr ""
+msgstr "Hora d'actualització (24 h)"
 
 #. label-group: General - Refresh
 msgctxt "#30018"
 msgid "Refresh"
-msgstr ""
+msgstr "Actualització"
 
 #. label-category: epgsettings
 msgctxt "#30019"
@@ -147,7 +147,7 @@ msgstr "EPG"
 #. label: EPG Settings - epgPath
 msgctxt "#30021"
 msgid "XMLTV path"
-msgstr ""
+msgstr "Camí de l'XMLTV"
 
 #. label: EPG Settings - epgUrl
 msgctxt "#30022"
@@ -157,12 +157,12 @@ msgstr "URL de XMLTV"
 #. label: EPG Settings - epgTSOverride
 msgctxt "#30023"
 msgid "Apply time shift to all channels"
-msgstr ""
+msgstr "Aplica el desfasament horari a tots els canals"
 
 #. label: EPG Settings - epgTimeShift
 msgctxt "#30024"
 msgid "EPG time shift"
-msgstr ""
+msgstr "Desfasament horari de l'EPG"
 
 #. label: General - m3uCache
 msgctxt "#30025"
@@ -177,71 +177,71 @@ msgstr "Fer servir el disc local com a memòria cau per a XMLTV"
 #. format-label: EPG Settings - epgTimeShift
 msgctxt "#30027"
 msgid "{0:.1f} hours"
-msgstr ""
+msgstr "{0:.1f} hores"
 
 #. label: General - tvChannelGroupsOnly
 msgctxt "#30028"
 msgid "Only load TV channels in groups"
-msgstr ""
+msgstr "Carrega només els canals de TV que pertanyen a grups"
 
 #. label-group: General - TV Groups
 msgctxt "#30029"
 msgid "TV Groups"
-msgstr ""
+msgstr "Grups de TV"
 
 #. label-category: channellogos
 #. label-group: Channel Logos - Channel Logos
 msgctxt "#30030"
 msgid "Channel Logos"
-msgstr ""
+msgstr "Logotips dels canals"
 
 #. label: Channel Logos - logoPath
 msgctxt "#30031"
 msgid "Channel logos folder"
-msgstr ""
+msgstr "Carpeta dels logotips dels canals"
 
 #. label: Channel Logos - logoBaseUrl
 msgctxt "#30032"
 msgid "Channel logos base URL"
-msgstr ""
+msgstr "URL base dels logotips dels canals"
 
 #. label-group: General - Radio Groups
 msgctxt "#30033"
 msgid "Radio Groups"
-msgstr ""
+msgstr "Grups de ràdio"
 
 #. label: General - tvGroupMoade
 msgctxt "#30034"
 msgid "TV group mode"
-msgstr ""
+msgstr "Mode dels grups de TV"
 
 #. label: General - radioGroupMoade
 msgctxt "#30035"
 msgid "Radio group mode"
-msgstr ""
+msgstr "Mode dels grups de ràdio"
 
 #. label-option: Channels - tvGroupmode
 #. label-option: Channels - radioGroupGode
 msgctxt "#30036"
 msgid "All groups"
-msgstr ""
+msgstr "Tots els grups"
 
 #. label-option: Channels - tvGroupMode
 #. label-option: Channels - radioGroupGode
 msgctxt "#30037"
 msgid "Some groups"
-msgstr ""
+msgstr "Alguns grups"
 
 #. label-option: General - tvGroupMode
 #. label-option: General - radioGroupGode
 msgctxt "#30038"
 msgid "Custom groups"
-msgstr ""
+msgstr "Grups personalitzats"
 
 #. label: Channels - numTvGroups
 msgctxt "#30039"
 msgid "Number of TV groups"
-msgstr ""
+msgstr "Nombre de grups de TV"
 
 #. label-group: Channel Logos - XMLTV Logos Options
 msgctxt "#30040"
@@ -251,7 +251,7 @@ msgstr "Opcions dels logos de XMLTV"
 #. label: Channel Logos - logoFromEpg
 msgctxt "#30041"
 msgid "Channels logos from XMLTV"
-msgstr ""
+msgstr "Logotips dels canals de l'XMLTV"
 
 #. label-option: Channel Logos - logoFromEpg
 msgctxt "#30042"
@@ -271,27 +271,27 @@ msgstr "Prefereix XMLTV"
 #. label: General - oneTvGroup
 msgctxt "#30045"
 msgid "TV group 1"
-msgstr ""
+msgstr "Grup de TV 1"
 
 #. label: General - twoTvGroup
 msgctxt "#30046"
 msgid "TV group 2"
-msgstr ""
+msgstr "Grup de TV 2"
 
 #. label: General - threeTvGroup
 msgctxt "#30047"
 msgid "TV group 3"
-msgstr ""
+msgstr "Grup de TV 3"
 
 #. label: General - fourTvGroup
 msgctxt "#30048"
 msgid "TV group 4"
-msgstr ""
+msgstr "Grup de TV 4"
 
 #. label: General - fiveTvGroup
 msgctxt "#30049"
 msgid "TV group 5"
-msgstr ""
+msgstr "Grup de TV 5"
 
 #. label-category: genres
 #. label-group: Genres - Genres
@@ -302,47 +302,47 @@ msgstr "Gèneres"
 #. label: Genres - useEpgGenreText
 msgctxt "#30051"
 msgid "Use genre text from XMLTV when mapping genres"
-msgstr ""
+msgstr "Utilitza el text de gènere de l'XMLTV en fer correspondre els gèneres"
 
 #. label: Genres - genresPath
 msgctxt "#30052"
 msgid "Genres path"
-msgstr ""
+msgstr "Camí dels gèneres"
 
 #. label: Genres - genresUrl
 msgctxt "#30053"
 msgid "Genres URL"
-msgstr ""
+msgstr "URL dels gèneres"
 
 #. label: Channels - customTvGroupsFile
 msgctxt "#30054"
 msgid "Custom TV groups file"
-msgstr ""
+msgstr "Fitxer de grups de TV personalitzats"
 
 #. label: General - oneRadioGroup
 msgctxt "#30055"
 msgid "Radio group 1"
-msgstr ""
+msgstr "Grup de ràdio 1"
 
 #. label: General - twoRadioGroup
 msgctxt "#30056"
 msgid "Radio group 2"
-msgstr ""
+msgstr "Grup de ràdio 2"
 
 #. label: General - threeRadioGroup
 msgctxt "#30057"
 msgid "Radio group 3"
-msgstr ""
+msgstr "Grup de ràdio 3"
 
 #. label: General - fourRadioGroup
 msgctxt "#30058"
 msgid "Radio group 4"
-msgstr ""
+msgstr "Grup de ràdio 4"
 
 #. label: General - fiveRadioGroup
 msgctxt "#30059"
 msgid "Radio group 5"
-msgstr ""
+msgstr "Grup de ràdio 5"
 
 #. label-category: advanced
 msgctxt "#30060"
@@ -352,154 +352,189 @@ msgstr "Avançat"
 #. label-group: Advanced - Multicast relay
 msgctxt "#30061"
 msgid "Multicast relay (udpxy)"
-msgstr ""
+msgstr "Retransmissor de multidifusió (udpxy)"
 
 #. label: Advanced - transformMulticastStreamUrls
 msgctxt "#30062"
 msgid "Transform multicast stream URLs"
-msgstr ""
+msgstr "Transforma els URL de les transmissions de multidifusió"
 
 #. label: Advanced - udpxyHost
 msgctxt "#30063"
 msgid "Relay hostname or IP address"
-msgstr ""
+msgstr "Nom d'amfitrió o adreça IP del retransmissor"
 
 #. label: Advanced - udpxyPort
 msgctxt "#30064"
 msgid "Relay port"
-msgstr ""
+msgstr "Port del retransmissor"
 
 #. label-group: Advanced - Streaming
 msgctxt "#30065"
 msgid "Streaming"
-msgstr ""
+msgstr "Transmissió"
 
 #. label: Advanced - useInputstreamAdaptiveforHls
 msgctxt "#30066"
 msgid "Use inputstream.adaptive for m3u8 (HLS) streams"
-msgstr ""
+msgstr "Utilitza inputstream.adaptive per a les transmissions m3u8 (HLS)"
 
 #. label: Advanced - useFFmpegReconnect
 msgctxt "#30067"
 msgid "Use FFmpeg http reconnect options if possible"
-msgstr ""
+msgstr "Utilitza les opcions de reconnexió HTTP de l'FFmpeg si és possible"
 
 #. label: Advanced - defaultUserAgent
 msgctxt "#30068"
 msgid "User-Agent"
-msgstr ""
+msgstr "User-Agent"
 
 #. label: Advanced - defaultInputstream
 msgctxt "#30069"
 msgid "Inputstream name"
-msgstr ""
+msgstr "Nom de l'Inputstream"
 
 #. label: Advanced - defaultMimeType
 msgctxt "#30070"
 msgid "MIME type"
-msgstr ""
+msgstr "Tipus MIME"
 
 #. label-group: Advanced - Channel defaults
 msgctxt "#30071"
 msgid "Channel defaults"
-msgstr ""
+msgstr "Valors per defecte dels canals"
 
 #. label: General - numRadioGroups
 msgctxt "#30072"
 msgid "Number of Radio groups"
-msgstr ""
+msgstr "Nombre de grups de ràdio"
 
 #. label: Channels - customRadioGroupsFile
 msgctxt "#30073"
 msgid "Custom Radio groups file"
-msgstr ""
+msgstr "Fitxer de grups de ràdio personalitzats"
 
 #. label: General - radioChannelGroupsOnly
 msgctxt "#30074"
 msgid "Only load Radio channels in groups"
-msgstr ""
+msgstr "Carrega només els canals de ràdio que pertanyen a grups"
 
 #. help: Channel Logos - useLogosLocalPathOnly
 msgctxt "#30075"
 msgid "For local logos path ignore M3U logos"
-msgstr ""
+msgstr "Amb un camí local per als logotips, ignora els logotips del M3U"
 
 #. label-category: Groups
 msgctxt "#30076"
 msgid "Groups"
-msgstr ""
+msgstr "Grups"
 
 #. label: EPG Settings - epgIgnoreCaseForChannelIds
 msgctxt "#30077"
 msgid "Ignore Case for EPG Channel IDs"
-msgstr ""
+msgstr "Ignora les majúscules i minúscules dels ID de canal de la guia"
 
 #. label-group: General - M3U Startup Check
 msgctxt "#30078"
 msgid "M3U Startup Check"
-msgstr ""
+msgstr "Comprovació del M3U a l'inici"
 
 #. label: Catchup - connectCheckTimoutSecs
 msgctxt "#30079"
 msgid "Timeout for check"
-msgstr ""
+msgstr "Temps d'espera de la comprovació"
 
 #. label: Catchup - connectCheckIntervalSecs
 msgctxt "#30080"
 msgid "Interval for check"
-msgstr ""
+msgstr "Interval de la comprovació"
+
+#. label-option: General - m3uPathType
+msgctxt "#30081"
+msgid "Xtream Codes login"
+msgstr "Inici de sessió de Xtream Codes"
+
+#. label: General - xtreamServer
+msgctxt "#30082"
+msgid "Server URL"
+msgstr "URL del servidor"
+
+#. label: General - xtreamUsername
+msgctxt "#30083"
+msgid "Username"
+msgstr "Nom d'usuari"
+
+#. label: General - xtreamPassword
+msgctxt "#30084"
+msgid "Password"
+msgstr "Contrasenya"
+
+#. label: General - xtreamStreamFormat
+msgctxt "#30085"
+msgid "Stream format"
+msgstr "Format de la transmissió"
+
+#. label-option: General - xtreamStreamFormat
+msgctxt "#30086"
+msgid "MPEG-TS"
+msgstr "MPEG-TS"
+
+#. label-option: General - xtreamStreamFormat
+msgctxt "#30087"
+msgid "HLS"
+msgstr "HLS"
 
 # empty strings from id 30075 to 30099
 #. label-category: catchup
 #. label-group: Catchup - Catchup
 msgctxt "#30100"
 msgid "Catchup"
-msgstr ""
+msgstr "Catchup"
 
 #. label: Catchup - enableCatchup
 msgctxt "#30101"
 msgid "Enable catchup"
-msgstr ""
+msgstr "Habilita el catchup"
 
 #. label: Catchup - catchupQueryFormat
 msgctxt "#30102"
 msgid "Query format string"
-msgstr ""
+msgstr "Cadena de format de la consulta"
 
 #. label: Catchup - catchupDays
 msgctxt "#30103"
 msgid "Catchup window"
-msgstr ""
+msgstr "Finestra de catchup"
 
 #. label: Catchup - allChannelsCatchupMode
 msgctxt "#30104"
 msgid "Channels support catchup using mode"
-msgstr ""
+msgstr "Els canals admeten el catchup amb el mode"
 
 #. label-group: Catchup - Watch From EPG
 msgctxt "#30105"
 msgid "Watch From EPG"
-msgstr ""
+msgstr "Mira des de l'EPG"
 
 #. label: Catchup - catchupPlayEpgAsLive
 msgctxt "#30106"
 msgid "Play from EPG in Live TV mode (using timeshift)"
-msgstr ""
+msgstr "Reprodueix des de l'EPG en mode TV en directe (amb salts en el temps)"
 
 #. label: Catchup - catchupWatchEpgBeginBuffer
 msgctxt "#30107"
 msgid "Buffer before program start"
-msgstr ""
+msgstr "Marge abans de l'inici del programa"
 
 #. label: Catchup - catchupWatchEpgEndBuffer
 msgctxt "#30108"
 msgid "Buffer after program end"
-msgstr ""
+msgstr "Marge després del final del programa"
 
 #. label: Catchup - catchupOnlyOnFinishedProgrammes
 msgctxt "#30109"
 msgid "Catchup only available on finished programmes"
-msgstr ""
+msgstr "Catchup disponible només en programes acabats"
 
 #. label-option: Catchup - allChannelsCatchupMode
 msgctxt "#30110"
@@ -514,42 +549,42 @@ msgstr "Per defecte"
 #. label-option: Catchup - allChannelsCatchupMode
 msgctxt "#30112"
 msgid "Append"
-msgstr ""
+msgstr "Afegeix"
 
 #. label-option: Catchup - allChannelsCatchupMode
 msgctxt "#30113"
 msgid "Shift (SIPTV)"
-msgstr ""
+msgstr "Desplaçament (SIPTV)"
 
 #. label-option: Catchup - allChannelsCatchupMode
 msgctxt "#30114"
 msgid "Flussonic"
-msgstr ""
+msgstr "Flussonic"
 
 #. label-option: Catchup - allChannelsCatchupMode
 msgctxt "#30115"
 msgid "Xtream codes"
-msgstr ""
+msgstr "Xtream codes"
 
 #. label: Catchup - catchupOverrideMode
 msgctxt "#30116"
 msgid "Include channels"
-msgstr ""
+msgstr "Inclou els canals"
 
 #. label-option: Catchup - catchupOverrideMode
 msgctxt "#30117"
 msgid "without catchup mode"
-msgstr ""
+msgstr "sense mode de catchup"
 
 #. label-option: Catchup - catchupOverrideMode
 msgctxt "#30118"
 msgid "with catchup mode"
-msgstr ""
+msgstr "amb mode de catchup"
 
 #. label-option: Catchup - catchupOverrideMode
 msgctxt "#30119"
 msgid "with and without catchup mode (all channels)"
-msgstr ""
+msgstr "amb mode de catchup i sense (tots els canals)"
 
 #. label-category: timeshift
 #. label-group: Timeshift - Timeshift
@@ -560,79 +595,79 @@ msgstr "Salts en el temps"
 #. label: Timeshift - timeshiftEnabled
 msgctxt "#30121"
 msgid "Enable timeshift"
-msgstr ""
+msgstr "Habilita els salts en el temps"
 
 #. label: Timeshift - timeshiftEnabledHttp
 msgctxt "#30122"
 msgid "Enable timeshift for HTTP based streams"
-msgstr ""
+msgstr "Habilita els salts en el temps per a les transmissions HTTP"
 
 #. label: Timeshift - timeshiftFFmpegdirectSettings
 msgctxt "#30123"
 msgid "- Modify inputstream.ffmpegdirect settings..."
-msgstr ""
+msgstr "- Modifica la configuració d'inputstream.ffmpegdirect..."
 
 #. label-group: Timeshift - Inputstream Settings
 msgctxt "#30124"
 msgid "Inputstream Settings"
-msgstr ""
+msgstr "Configuració d'Inputstream"
 
 #. label: Timeshift - timeshiftCustom
 msgctxt "#30125"
 msgid "Always enable timeshift stream mode if missing"
-msgstr ""
+msgstr "Habilita sempre el mode de transmissió amb salts en el temps si no hi és"
 
 #. label: Timeshift - timeshiftEnabledAll
 msgctxt "#30126"
 msgid "Enable timeshift for all streams"
-msgstr ""
+msgstr "Habilita els salts en el temps per a totes les transmissions"
 
 #. label: Timeshift - timeshiftEnabledUdp
 msgctxt "#30127"
 msgid "Enable timeshift for UDP based streams"
-msgstr ""
+msgstr "Habilita els salts en el temps per a les transmissions UDP"
 
 #. label-option: Catchup - catchupCorrection
 msgctxt "#30128"
 msgid "Catchup correction"
-msgstr ""
+msgstr "Correcció del catchup"
 
 # empty strings from id 30129 to 30449
 #. category-lavel: Media
 #. group-label: Media - Media
 msgctxt "#30150"
 msgid "Media"
-msgstr ""
+msgstr "Mitjans"
 
 #. label: Media - mediaGroupByTitle
 msgctxt "#30151"
 msgid "Group entries by title"
-msgstr ""
+msgstr "Agrupa les entrades per títol"
 
 #. label: Media - mediaGroupBySeason
 msgctxt "#30152"
 msgid "Group entries by season"
-msgstr ""
+msgstr "Agrupa les entrades per temporada"
 
 #. label: Media - mediaBySeasonEpisode
 msgctxt "#30153"
 msgid "Include season and episode number in title"
-msgstr ""
+msgstr "Inclou el número de temporada i d'episodi al títol"
 
 #. label: Media - mediaVODAsRecordings
 msgctxt "#30154"
 msgid "Include VODs as media"
-msgstr ""
+msgstr "Inclou els VOD com a mitjans"
 
 #. label: Media - mediaEnabled
 msgctxt "#30155"
 msgid "Show Media as recordings"
-msgstr ""
+msgstr "Mostra els mitjans com a enregistraments"
 
 #. label: Media - mediaUseM3UGroupForGrouping
 msgctxt "#30156"
 msgid "Use M3U Group name in path"
-msgstr ""
+msgstr "Utilitza el nom del grup M3U al camí"
 
 #. label-option: Media - mediaEnabled - IGNORE_GROUP_NAME
 msgctxt "#30157"
@@ -642,22 +677,22 @@ msgstr "Mai"
 #. label-option: Media - mediaEnabled - ALWAYS_APPEND
 msgctxt "#30158"
 msgid "Always append"
-msgstr ""
+msgstr "Afegeix sempre"
 
 #. label-option: Media - mediaEnabled - ONLY_IF_EMPTY
 msgctxt "#30159"
 msgid "When no media-dir is present"
-msgstr ""
+msgstr "Quan no hi ha cap media-dir"
 
 #. label: Media - mediaForcePlaylist
 msgctxt "#30160"
 msgid "Force all M3U entries to be media"
-msgstr ""
+msgstr "Força que totes les entrades M3U siguin mitjans"
 
 #. label: General - reloadOnLocalFileChange
 msgctxt "#30161"
 msgid "Reload when local files change"
-msgstr ""
+msgstr "Torna a carregar quan canviïn els fitxers locals"
 
 # empty strings from id 30128 to 30449
 #. label: TV
@@ -674,17 +709,17 @@ msgstr "Ràdio"
 #. notification: Inputstreams
 msgctxt "#30500"
 msgid "Inputstream error"
-msgstr ""
+msgstr "Error d'Inputstream"
 
 #. notification: Inputstreams
 msgctxt "#30501"
 msgid "The %s addon is not installed."
-msgstr ""
+msgstr "El complement %s no està instal·lat."
 
 #. notification: Inputstreams
 msgctxt "#30502"
 msgid "The %s addon is not enabled."
-msgstr ""
+msgstr "El complement %s no està habilitat."
 
 # empty strings from id 30503 to 30599
 #. ############
@@ -694,62 +729,62 @@ msgstr ""
 #. help-category: General
 msgctxt "#30600"
 msgid "General settings required for the addon to function."
-msgstr ""
+msgstr "Configuració general necessària perquè el complement funcioni."
 
 #. help: General - m3uPathType
 msgctxt "#30601"
-msgid "Select where to find the M3U resource. The options are: [B]Local path[/B] - A path to an M3U file whether it be on the device or the local network; [B]Remote path[/B] - A URL specifying the location of the M3U file."
-msgstr ""
+msgid "Select where to find the M3U resource. The options are: [B]Local path[/B] - A path to an M3U file whether it be on the device or the local network; [B]Remote path[/B] - A URL specifying the location of the M3U file; [B]Xtream Codes login[/B] - Load the live channels of an Xtream Codes account using its server URL, username and password. Xtream Codes channels are handled as an M3U playlist, so settings that mention M3U apply to them too."
+msgstr "Seleccioneu on es troba el recurs M3U. Les opcions són: [B]Camí local[/B] - Un camí a un fitxer M3U, ja sigui al dispositiu o a la xarxa local; [B]Camí remot[/B] - Un URL que indica la ubicació del fitxer M3U; [B]Inici de sessió de Xtream Codes[/B] - Carrega els canals en directe d'un compte de Xtream Codes amb l'URL del servidor, el nom d'usuari i la contrasenya. Els canals de Xtream Codes es tracten com una llista de reproducció M3U, de manera que els paràmetres que esmenten M3U també s'hi apliquen."
 
 #. help: General - m3uPath
 msgctxt "#30602"
 msgid "If location is [B]Local path[/B] this setting must contain a valid path for the addon to function."
-msgstr ""
+msgstr "Si la ubicació és [B]Camí local[/B], aquesta opció ha de contenir un camí vàlid perquè el complement funcioni."
 
 #. help: General - m3uUrl
 msgctxt "#30603"
 msgid "If location is [B]Remote path[/B] this setting must contain a valid URL for the addon to function."
-msgstr ""
+msgstr "Si la ubicació és [B]Camí remot[/B], aquesta opció ha de contenir un URL vàlid perquè el complement funcioni."
 
 #. help: General - m3uCache
 msgctxt "#30604"
 msgid "If location is [B]Remote path[/B] select whether or not the the M3U file should be cached locally."
-msgstr ""
+msgstr "Si la ubicació és [B]Camí remot[/B], seleccioneu si el fitxer M3U s'ha de desar a la memòria cau localment."
 
 #. help: General - startNum
 msgctxt "#30605"
 msgid "The number to start numbering channels from. Only used when [B]Use backend channel numbers[/B] from PVR settings is enabled and a channel number is not supplied in the M3U file."
-msgstr ""
+msgstr "El número a partir del qual es numeraran els canals. Només s'utilitza quan l'opció [B]Utilitza els números dels canals del dorsal[/B] de la configuració del PVR està habilitada i el fitxer M3U no proporciona cap número de canal."
 
 #. help: General - numberByOrder
 msgctxt "#30606"
 msgid "Ignore any 'tvg-chno' tags and only number channels by the order in the M3U starting at 'Start channel number'."
-msgstr ""
+msgstr "Ignora les etiquetes 'tvg-chno' i numera els canals només per l'ordre al M3U, començant pel 'Número de canal inicial'."
 
 #. help: General - m3uRefreshMode
 msgctxt "#30607"
 msgid "Select the auto refresh mode for the M3U/XMLTV files. Note that caching is disabled if auto refresh is used. The options are: [B]Disabled[/B] - Don't auto refresh the files; [B]Repeated refresh[/B] - Refresh the files on a minute based interval; [B]Once per day[/B] - Refresh the files once per day."
-msgstr ""
+msgstr "Seleccioneu el mode d'actualització automàtica dels fitxers M3U/XMLTV. Tingueu en compte que la memòria cau s'inhabilita si s'utilitza l'actualització automàtica. Les opcions són: [B]Inhabilitat[/B] - No actualitzis els fitxers automàticament; [B]Actualització periòdica[/B] - Actualitza els fitxers cada cert nombre de minuts; [B]Un cop al dia[/B] - Actualitza els fitxers un cop al dia."
 
 #. help: General - m3uRefreshIntervalMins
 msgctxt "#30608"
 msgid "If M3U auto refresh mode is [B]Repeated refresh[/B] refresh the files every time this number of minutes passes. Max 120 minutes."
-msgstr ""
+msgstr "Si el mode d'actualització automàtica del M3U és [B]Actualització periòdica[/B], actualitza els fitxers cada cop que passi aquest nombre de minuts. Màxim 120 minuts."
 
 #. help: General - m3uRefreshHour
 msgctxt "#30609"
 msgid "If auto refresh mode is [B]Once per day[/B] refresh the files every time this hour of the day is reached."
-msgstr ""
+msgstr "Si el mode d'actualització automàtica és [B]Un cop al dia[/B], actualitza els fitxers cada cop que s'arribi a aquesta hora del dia."
 
 #. help: General - tvChannelGroupsOnly
 msgctxt "#30610"
 msgid "Only TV channels that belong to groups (i.e. have a [B]group-title[/B] attribute) will be loaded from the M3U file."
-msgstr ""
+msgstr "Només es carregaran del fitxer M3U els canals de TV que pertanyin a grups (és a dir, que tinguin un atribut [B]group-title[/B])."
 
 #. help: Channels - tvGroupMode
 msgctxt "#30611"
 msgid "Choose from one of the following three modes: [B]All groups[/B] Load all TV groups from the M3U file; [B]Some groups[/B] Only load the groups specified in the next options; [B]Custom groups[/B] Load a set of groups from the M3U file whose names are loaded from an XML file."
-msgstr ""
+msgstr "Trieu un dels modes següents: [B]Tots els grups[/B] Carrega tots els grups de TV del fitxer M3U; [B]Alguns grups[/B] Carrega només els grups especificats a les opcions següents; [B]Grups personalitzats[/B] Carrega del fitxer M3U un conjunt de grups els noms dels quals es carreguen d'un fitxer XML."
 
 #. help: Channels - oneTvGroup
 #. help: Channels - twoTvGroup
@@ -758,12 +793,12 @@ msgstr ""
 #. help: Channels - fiveTvGroup
 msgctxt "#30612"
 msgid "If the previous option has been has been set to 'Some groups' you need to specify a TV group to be loaded from the M3U file. Please note that this is the group name as shown in the group-title attribute (i.e. 'UK (TV)'). This setting is case-sensitive."
-msgstr ""
+msgstr "Si l'opció anterior s'ha establert a 'Alguns grups', heu d'especificar un grup de TV que es carregarà del fitxer M3U. Tingueu en compte que és el nom del grup tal com es mostra a l'atribut group-title (p. ex. 'UK (TV)'). Aquesta opció distingeix entre majúscules i minúscules."
 
 #. help: Channels - radioGroupMode
 msgctxt "#30613"
 msgid "Choose from one of the following three modes: [B]All groups[/B] Load all Radio groups from the M3U file[/B]; [B]Some groups[/B] Only load the groups specified in the next options; [B]Custom groups[/B] Load a set of groups from the M3U file whose names are loaded from an XML file."
-msgstr ""
+msgstr "Trieu un dels modes següents: [B]Tots els grups[/B] Carrega tots els grups de ràdio del fitxer M3U[/B]; [B]Alguns grups[/B] Carrega només els grups especificats a les opcions següents; [B]Grups personalitzats[/B] Carrega del fitxer M3U un conjunt de grups els noms dels quals es carreguen d'un fitxer XML."
 
 #. help: Channels - oneRadioGroup
 #. help: Channels - twoRadioGroup
@@ -772,246 +807,266 @@ msgstr ""
 #. help: Channels - fiveRadioGroup
 msgctxt "#30614"
 msgid "If the previous option has been has been set to 'Some groups' you need to specify a Radio group to be fetched from the M3U file. Please not that this is the group name as shown on the group-title attribute (i.e. 'UK (Radio)'). This setting is case-sensitive."
-msgstr ""
+msgstr "Si l'opció anterior s'ha establert a 'Alguns grups', heu d'especificar un grup de ràdio que s'obtindrà del fitxer M3U. Tingueu en compte que és el nom del grup tal com es mostra a l'atribut group-title (p. ex. 'UK (Radio)'). Aquesta opció distingeix entre majúscules i minúscules."
 
 #. help: Channels - customTvGroupsFile
 msgctxt "#30615"
 msgid "The file used to load the custom TV groups. The default file is `customTVGroups-example.xml`."
-msgstr ""
+msgstr "El fitxer que s'utilitza per carregar els grups de TV personalitzats. El fitxer per defecte és `customTVGroups-example.xml`."
 
 #. help: Channels - customRadioGroupsFile
 msgctxt "#30616"
 msgid "The file used to load the custom Radio groups. The default file is `customRadioGroups-example.xml`."
-msgstr ""
+msgstr "El fitxer que s'utilitza per carregar els grups de ràdio personalitzats. El fitxer per defecte és `customRadioGroups-example.xml`."
 
 #. help: Channels - numTvGroups
 msgctxt "#30617"
 msgid "The number of TV groups to load when `Some groups` is the selected mode. Up to 5 can be chosen. If more than 5 are required the 'Custom groups' mode should be used instead."
-msgstr ""
+msgstr "El nombre de grups de TV que es carregaran quan el mode seleccionat és `Alguns grups`. Se'n poden triar fins a 5. Si en calen més de 5, cal utilitzar el mode 'Grups personalitzats'."
 
 #. help: Channels - numRadioGroups
 msgctxt "#30618"
 msgid "The number of Radio groups to load when `Some groups` is the selected mode. Up to 5 can be chosen. If more than 5 are required the 'Custom groups'  mode should be used instead."
-msgstr ""
+msgstr "El nombre de grups de ràdio que es carregaran quan el mode seleccionat és `Alguns grups`. Se'n poden triar fins a 5. Si en calen més de 5, cal utilitzar el mode 'Grups personalitzats'."
 
 #. help: General - radioChannelGroupsOnly
 msgctxt "#30619"
 msgid "Only Radio channels that belong to groups (i.e. have a [B]group-title[/B] attribute) will be loaded from the M3U file."
-msgstr ""
+msgstr "Només es carregaran del fitxer M3U els canals de ràdio que pertanyin a grups (és a dir, que tinguin un atribut [B]group-title[/B])."
 
 #. help info - EPG Settings
 #. help-category: EPG Settings
 msgctxt "#30620"
 msgid "Settings related to the EPG. Note that Kodi will only load the EPG data when it needs to. The add-on will force a load of the EPG data regardless of whether or not Kodi requests it if either catchup is enabled or XMLTV logos are required."
-msgstr ""
+msgstr "Opcions relacionades amb la guia. Tingueu en compte que Kodi només carrega les dades de la guia quan les necessita. El complement forçarà la càrrega de les dades de la guia, tant si Kodi ho demana com si no, si el catchup està habilitat o calen logotips de XMLTV."
 
 #. help: EPG Settings - epgPathType
 msgctxt "#30621"
 msgid "Select where to find the XMLTV resource. The options are: [B]Local path[/B] - A path to an XMLTV file whether it be on the device or the local network; [B]Remote path[/B] - A URL specifying the location of the XMLTV file."
-msgstr ""
+msgstr "Seleccioneu on es troba el recurs XMLTV. Les opcions són: [B]Camí local[/B] - Un camí a un fitxer XMLTV, ja sigui al dispositiu o a la xarxa local; [B]Camí remot[/B] - Un URL que indica la ubicació del fitxer XMLTV."
 
 #. help: EPG Settings - epgPath
 msgctxt "#30622"
 msgid "If location is [B]Local Path[/B] this setting should contain a valid path."
-msgstr ""
+msgstr "Si la ubicació és [B]Camí local[/B], aquesta opció ha de contenir un camí vàlid."
 
 #. help: EPG Settings - epgUrl
 msgctxt "#30623"
 msgid "If location is [B]Remote Path[/B] this setting should contain a valid URL."
-msgstr ""
+msgstr "Si la ubicació és [B]Camí remot[/B], aquesta opció ha de contenir un URL vàlid."
 
 #. help: EPG Settings - epgCache
 msgctxt "#30624"
 msgid "If location is [B]Remote path[/B] select whether or not the the XMLTV file should be cached locally."
-msgstr ""
+msgstr "Si la ubicació és [B]Camí remot[/B], seleccioneu si el fitxer XMLTV s'ha de desar a la memòria cau localment."
 
 #. help: EPG Settings - epgTimeShift
 msgctxt "#30625"
 msgid "Adjust the EPG times by this value, from -12 hours to +14 hours."
-msgstr ""
+msgstr "Ajusta les hores de la guia amb aquest valor, de -12 hores a +14 hores."
 
 #. help: EPG Settings - epgTSOverside
 msgctxt "#30626"
 msgid "Whether or not to override the time shift for all channels with `EPG time shift`. If not enabled `EPG time shift` plus the individual time shift per channel (if available) will be used."
-msgstr ""
+msgstr "Indica si se substitueix el desfasament horari de tots els canals per `Desfasament horari de l'EPG`. Si no està habilitat, s'utilitzarà `Desfasament horari de l'EPG` més el desfasament horari individual de cada canal (si n'hi ha)."
 
 #. help: EPG Settings - epgIgnoreCaseForChannelIds
 msgctxt "#30627"
 msgid "Ignore Case for EPG Channel IDs, also known as tvg-id's, when matching channels to EPG entries. If disabled, only case senitive matching will be used."
-msgstr ""
+msgstr "Ignora les majúscules i minúscules dels ID de canal de la guia, també coneguts com a tvg-id, en fer coincidir els canals amb les entrades de la guia. Si s'inhabilita, només s'utilitzarà la coincidència que distingeix entre majúscules i minúscules."
 
 #. help: EPG Settings - connectionCheckTimeoutSecs
 msgctxt "#30628"
 msgid "When checking for a valid M3U file, the length of time to wait before timing out the attempt."
-msgstr ""
+msgstr "Quan es comprova si hi ha un fitxer M3U vàlid, temps que s'espera abans de donar l'intent per esgotat."
 
 #. help: EPG Settings - connectionCheckIntervalSecs
 msgctxt "#30629"
 msgid "When checking for a valid M3U file, the length of time to wait between attempts. Note that a valid file will only be checked for on startup and once a valid file is found all checks stop."
-msgstr ""
+msgstr "Quan es comprova si hi ha un fitxer M3U vàlid, temps que s'espera entre intents. Tingueu en compte que només es comprova si hi ha un fitxer vàlid a l'inici i que, un cop se'n troba un, s'aturen totes les comprovacions."
+
+#. help: General - xtreamServer
+msgctxt "#30630"
+msgid "If location is [B]Xtream Codes login[/B] this setting must contain the server URL given by the provider, e.g. http://example.com:8080."
+msgstr "Si la ubicació és [B]Inici de sessió de Xtream Codes[/B], aquest paràmetre ha de contenir l'URL del servidor que us ha donat el proveïdor, p. ex. http://example.com:8080."
+
+#. help: General - xtreamUsername
+msgctxt "#30631"
+msgid "If location is [B]Xtream Codes login[/B] this setting must contain the account username."
+msgstr "Si la ubicació és [B]Inici de sessió de Xtream Codes[/B], aquest paràmetre ha de contenir el nom d'usuari del compte."
+
+#. help: General - xtreamPassword
+msgctxt "#30632"
+msgid "If location is [B]Xtream Codes login[/B] this setting must contain the account password."
+msgstr "Si la ubicació és [B]Inici de sessió de Xtream Codes[/B], aquest paràmetre ha de contenir la contrasenya del compte."
+
+#. help: General - xtreamStreamFormat
+msgctxt "#30633"
+msgid "The stream format to request for channels and catchup. [B]MPEG-TS[/B] is supported by most providers; [B]HLS[/B] may be needed if the provider does not allow MPEG-TS for the account."
+msgstr "El format de la transmissió que es demana per als canals i el catchup. [B]MPEG-TS[/B] és compatible amb la majoria de proveïdors; [B]HLS[/B] pot ser necessari si el proveïdor no permet MPEG-TS per al compte."
 
 # empty strings from id 30627 to 30639
 #. help info - Channel Logos
 #. help-category: Channel Logos
 msgctxt "#30640"
 msgid "Settings related to Channel Logos."
-msgstr ""
+msgstr "Configuració relacionada amb els logotips dels canals."
 
 #. help: Channel Logos - logoPathType
 msgctxt "#30641"
 msgid "Select where to find the channel logos. The options are: [B]Local path[/B] - A path to a folder whether it be on the device or the local network; [B]Remote path[/B] - A base URL specifying the location of the logos."
-msgstr ""
+msgstr "Seleccioneu on es troben els logotips dels canals. Les opcions són: [B]Camí local[/B] - Un camí a una carpeta, ja sigui al dispositiu o a la xarxa local; [B]Camí remot[/B] - Un URL base que indica la ubicació dels logotips."
 
 #. help: Channel Logos - logo Path
 msgctxt "#30642"
 msgid "If location is [B]Local Path[/B] this setting should contain a valid folder."
-msgstr ""
+msgstr "Si la ubicació és [B]Camí local[/B], aquesta opció ha de contenir una carpeta vàlida."
 
 #. help: Channel Logos - logoBaseUrl
 msgctxt "#30643"
 msgid "If location is [B]Remote Path[/B] this setting should contain a valid base URL."
-msgstr ""
+msgstr "Si la ubicació és [B]Camí remot[/B], aquesta opció ha de contenir un URL base vàlid."
 
 #. help: Channel Logos - logoFromEpg
 msgctxt "#30644"
 msgid "Preference on how to handle channel logos. The options are: [B]Ignore[/B] - Don't use channel logos from an XMLTV file; [B]Prefer M3U[/B] - Use the channel logo from the M3U if available otherwise use the XMLTV logo; [B]Prefer XMLTV[/B] - Use the channel logo from the XMLTV file if available otherwise use the M3U logo."
-msgstr ""
+msgstr "Preferència sobre com tractar els logotips dels canals. Les opcions són: [B]Ignora[/B] - No utilitzis els logotips dels canals d'un fitxer XMLTV; [B]Prefereix M3U[/B] - Utilitza el logotip del canal del M3U si n'hi ha; si no, utilitza el logotip de l'XMLTV; [B]Prefereix XMLTV[/B] - Utilitza el logotip del canal del fitxer XMLTV si n'hi ha; si no, utilitza el logotip del M3U."
 
 #. help: Channel Logos - useLogosLocalPathOnly
 msgctxt "#30645"
 msgid "If a local path is selected for logos ignore any logos from the M3U file."
-msgstr ""
+msgstr "Si se selecciona un camí local per als logotips, s'ignorarà qualsevol logotip del fitxer M3U."
 
 # empty strings from id 30645 to 30659
 #. help info - Genres
 #. help-category: Genres
 msgctxt "#30660"
 msgid "Settings related to genres."
-msgstr ""
+msgstr "Configuració relacionada amb els gèneres."
 
 #. help: Genres - useEpgGenreText
 msgctxt "#30661"
 msgid "If enabled, and a genre mapping file is used to get a genre type and sub type use the EPG's genre text (i.e. 'category' text) for the genre instead of the kodi default text."
-msgstr ""
+msgstr "Si està habilitat i s'utilitza un fitxer de correspondència de gèneres per obtenir un tipus i un subtipus de gènere, utilitza el text de gènere de l'EPG (és a dir, el text de 'category') per al gènere en lloc del text per defecte de Kodi."
 
 #. help: Genres - genresPathType
 msgctxt "#30662"
 msgid "Select where to find the genres XML resource. The options are: [B]Local path[/B] - A path to a genres XML file whether it be on the device or the local network; [B]Remote path[/B] - A URL specifying the location of the genres XML file."
-msgstr ""
+msgstr "Seleccioneu on es troba el recurs XML de gèneres. Les opcions són: [B]Camí local[/B] - Un camí a un fitxer XML de gèneres, ja sigui al dispositiu o a la xarxa local; [B]Camí remot[/B] - Un URL que indica la ubicació del fitxer XML de gèneres."
 
 #. help: Genres - genresPath
 msgctxt "#30663"
 msgid "If location is [B]Local Path[/B] this setting should contain a valid path."
-msgstr ""
+msgstr "Si la ubicació és [B]Camí local[/B], aquesta opció ha de contenir un camí vàlid."
 
 #. help: Genres - genresUrl
 msgctxt "#30664"
 msgid "If location is [B]Remote Path[/B] this setting should contain a valid URL."
-msgstr ""
+msgstr "Si la ubicació és [B]Camí remot[/B], aquesta opció ha de contenir un URL vàlid."
 
 # empty strings from id 30665 to 30679
 #. help info - Advanced
 #. help-category: Advanced
 msgctxt "#30680"
 msgid "Advanced settings including multicast relays, streaming properties etc."
-msgstr ""
+msgstr "Configuració avançada, com ara retransmissors de multidifusió, propietats de les transmissions, etc."
 
 #. help: Advanced - transformMulticastStreamUrls
 msgctxt "#30681"
 msgid "Multicast (UDP/RTP) streams do not work well on Wifi networks. A multicast relay can convert the stream from UDP/RTP multicast to HTTP. Enabling this option will transform multicast stream URLs from the M3U file to HTTP addresses so they can be accesssed via a 'udpxy' relay on the local network. E.g. a UDP multicast stream URL like 'udp://@239.239.3.38:5239' would get transformed to something like 'http://192.168.1.1:4000/udp/239.239.3.38:5239'."
-msgstr ""
+msgstr "Les transmissions de multidifusió (UDP/RTP) no funcionen bé a les xarxes wifi. Un retransmissor de multidifusió pot convertir la transmissió de multidifusió UDP/RTP a HTTP. Si habiliteu aquesta opció, els URL de les transmissions de multidifusió del fitxer M3U es transformaran en adreces HTTP perquè s'hi pugui accedir mitjançant un retransmissor 'udpxy' de la xarxa local. P. ex., un URL de transmissió de multidifusió UDP com 'udp://@239.239.3.38:5239' es transformaria en alguna cosa com 'http://192.168.1.1:4000/udp/239.239.3.38:5239'."
 
 #. help: Advanced - udpxyHost
 msgctxt "#30682"
 msgid "The hostname or ip address of the multicast relay (udpxy) on the local network."
-msgstr ""
+msgstr "El nom d'amfitrió o l'adreça IP del retransmissor de multidifusió (udpxy) de la xarxa local."
 
 #. help: Advanced - udpxyPort
 msgctxt "#30683"
 msgid "The port of the multicast relay (udpxy) on the local network."
-msgstr ""
+msgstr "El port del retransmissor de multidifusió (udpxy) de la xarxa local."
 
 #. help: Advanced - useInputstreamAdaptiveforHls
 msgctxt "#30684"
 msgid "Use inputstream.adaptive instead of ffmpeg's libavformat for m3u8 (HLS) streams."
-msgstr ""
+msgstr "Utilitza inputstream.adaptive en lloc de libavformat de l'ffmpeg per a les transmissions m3u8 (HLS)."
 
 #. help: Advanced - useFFmpegReconnect
 msgctxt "#30685"
 msgid "Note this can only apply to http/https streams that are processed by libavformat (e.g. M3u8/HLS). Using libavformat can be specified in an M3U file by setting the property `inputstream` as `inputstream.ffmpeg` for kodi's internal implementation or `inputstream.ffmpegdirect` for addon version. I.e. adding the line: `#KODIPROP:inputstream=inputstream.ffmpeg`. If this option is not enabled it can still be enabled per stream/channel by adding a kodi property, i.e.: `#KODIPROP:http-reconnect=true`."
-msgstr ""
+msgstr "Tingueu en compte que això només s'aplica a les transmissions http/https processades per libavformat (p. ex. M3u8/HLS). L'ús de libavformat es pot especificar en un fitxer M3U establint la propietat `inputstream` a `inputstream.ffmpeg` per a la implementació interna de Kodi o a `inputstream.ffmpegdirect` per a la versió en complement. És a dir, afegint la línia: `#KODIPROP:inputstream=inputstream.ffmpeg`. Si aquesta opció no està habilitada, encara es pot habilitar per transmissió o canal afegint una propietat de Kodi, p. ex.: `#KODIPROP:http-reconnect=true`."
 
 #. help: Advanced - defaultUserAgent
 msgctxt "#30686"
 msgid "Use this User-Agent if there is not one supplied as a property or as part of the channel stream URL."
-msgstr ""
+msgstr "Utilitza aquest User-Agent si no se n'ha proporcionat cap com a propietat o com a part de l'URL de la transmissió del canal."
 
 #. help: Advanced - defaultInputstream
 msgctxt "#30687"
 msgid "Use this inputsream as the default if there is not one supplied as a property (KODIPROP) of the channel. Use with care as this will disable any use of the addon's default stream inspection behaviour. Note that for `inputstream.ffmpegdirect` if both `mimetype` and `inputstream.ffmpegdirect.manifest_type` are unset stream inspection will still occur if required."
-msgstr ""
+msgstr "Utilitza aquest inputstream per defecte si no se n'ha proporcionat cap com a propietat (KODIPROP) del canal. Feu-ho servir amb compte, ja que inhabilitarà la inspecció de transmissions per defecte del complement. Tingueu en compte que, per a `inputstream.ffmpegdirect`, si no s'han establert ni `mimetype` ni `inputstream.ffmpegdirect.manifest_type`, la inspecció de la transmissió es farà igualment si cal."
 
 #. help: Advanced - defaultMimeType
 msgctxt "#30688"
 msgid "Use this MIME type as the default if there is not one supplied as a property (KODIPROP) of the channel. Use with care as this will disable any use of the addon's default stream inspection behaviour."
-msgstr ""
+msgstr "Utilitza aquest tipus MIME per defecte si no se n'ha proporcionat cap com a propietat (KODIPROP) del canal. Feu-ho servir amb compte, ja que inhabilitarà la inspecció de transmissions per defecte del complement."
 
 # empty strings from id 30689 to 30699
 #. help info - Catchup
 #. help-category: Catchup
 msgctxt "#30700"
 msgid "Catchup settings for viewing archived live programmes. Allows the option of 'Play programme' when viewing EPG entry info."
-msgstr ""
+msgstr "Opcions de catchup per veure programes en directe arxivats. Permet l'opció 'Reprodueix el programa' en veure la informació d'una entrada de la guia."
 
 #. help: Catchup - enableCatchup
 msgctxt "#30701"
 msgid "Should be enabled if there are channels supporting catchup in your M3U list."
-msgstr ""
+msgstr "S'ha d'habilitar si a la vostra llista M3U hi ha canals que admeten catchup."
 
 #. help: Catchup - catchupQueryFormat
 msgctxt "#30702"
 msgid "A query format string (provider dependent) allowing timestamp information to be appended to a URL to denote when to catchup from. E.g. `&cutv={Y}-{m}-{d}T{H}:{M}:{S}`, which allows year, month, day, hour minute and second to be inserted to give: `&cutv=2019-11-26T22:00:32`. If the M3U entry using has a catchup mode of 'default' or 'append' and a 'catchup-source' tag is provided in the M3U entry this setting will be ignored."
-msgstr ""
+msgstr "Una cadena de format de consulta (depèn del proveïdor) que permet afegir informació de data i hora a un URL per indicar des de quan s'ha de fer el catchup. P. ex. `&cutv={Y}-{m}-{d}T{H}:{M}:{S}`, que permet inserir l'any, el mes, el dia, l'hora, el minut i el segon per obtenir: `&cutv=2019-11-26T22:00:32`. Si l'entrada M3U té un mode de catchup 'default' o 'append' i s'hi proporciona una etiqueta 'catchup-source', aquesta opció s'ignorarà."
 
 #. help: Catchup - catchupDays
 msgctxt "#30703"
 msgid "A number of days into the past in which it is possible to catchup on a programme. Can be overidden in an M3U entry using a 'catchup-days' tag."
-msgstr ""
+msgstr "El nombre de dies cap al passat durant els quals és possible recuperar un programa amb catchup. Es pot sobreescriure en una entrada M3U amb una etiqueta 'catchup-days'."
 
 #. help: Catchup - allChannelsCatchupMode
 msgctxt "#30704"
 msgid "If enabled it is assumed that channels support catchup using the selected catchup mode while also obeying the override mode. If required the 'Query format string' and 'Catchup window' number of days will come from the addon settings. If this option is disabled then an M3U entry must have at least a 'catchup=' tag to enable catchup. The options for how to build the catch URL are: [B]Disabled[/B] - Do not assume all channel support catchup; [B]Default[/B] - Use catchup source as the full catchup URL, if there is no catchup source use Append mode; [B]Append[/B] - Append the catchup source to the channel URL, if there is no catchup source using the 'Query format string'; [B]Shift (SIPTV)[/B] - Append the standard SIPTV catchup string to the channel URL; [B]Flussonic[/B] - Build a flussonic URL from the channel URL; [B]Xtream codes[/B] - Build an Xtream codes URL from the channel URL."
-msgstr ""
+msgstr "Si s'habilita, se suposa que els canals admeten catchup amb el mode seleccionat, tot respectant el mode de sobreescriptura. Si cal, la 'Cadena de format de consulta' i el nombre de dies de la 'Finestra de catchup' s'agafaran de la configuració del complement. Si aquesta opció està inhabilitada, una entrada M3U ha de tenir com a mínim una etiqueta 'catchup=' per habilitar el catchup. Les opcions per construir l'URL de catchup són: [B]Inhabilitat[/B] - No se suposa que tots els canals admeten catchup; [B]Per defecte[/B] - S'utilitza l'origen de catchup com a URL de catchup complet; si no hi ha origen de catchup, s'utilitza el mode Afegeix; [B]Afegeix[/B] - S'afegeix l'origen de catchup a l'URL del canal; si no hi ha origen de catchup, s'utilitza la 'Cadena de format de consulta'; [B]Shift (SIPTV)[/B] - S'afegeix la cadena de catchup estàndard de SIPTV a l'URL del canal; [B]Flussonic[/B] - Es construeix un URL de Flussonic a partir de l'URL del canal; [B]Xtream codes[/B] - Es construeix un URL d'Xtream codes a partir de l'URL del canal."
 
 #. help: Catchup - catchupPlayEpgAsLive
 msgctxt "#30705"
 msgid "When disabled any catchup programme from the past will be played like a video (bounded by start and end times). If enabled, it will instead act like a live stream with timeshift, also allowing the ability to skip back and forward programmes. Note that the only effect this option has on streams that do not support timeshifting is whether or not to apply the before/after buffer."
-msgstr ""
+msgstr "Si s'inhabilita, qualsevol programa de catchup del passat es reproduirà com un vídeo (limitat per les hores d'inici i de final). Si s'habilita, es comportarà com una transmissió en directe amb salts en el temps, cosa que també permet saltar enrere i endavant entre programes. Tingueu en compte que l'únic efecte d'aquesta opció en les transmissions que no admeten salts en el temps és si s'aplica o no el marge d'abans/després."
 
 #. help: Catchup - catchupWatchEpgBeginBuffer
 msgctxt "#30706"
 msgid "The amount of buffer to give before the playback start point of an EPG entry that will be watched as a video."
-msgstr ""
+msgstr "El marge que s'afegeix abans del punt d'inici de la reproducció d'una entrada de la guia que es veurà com un vídeo."
 
 #. help: Catchup - catchupWatchEpgEndBuffer
 msgctxt "#30707"
 msgid "The amount of buffer to give after the playback end point of an EPG entry that will be watched as a video."
-msgstr ""
+msgstr "El marge que s'afegeix després del punt final de la reproducció d'una entrada de la guia que es veurà com un vídeo."
 
 #. help: Catchup - catchupOnlyOnFinishedProgrammes
 msgctxt "#30708"
 msgid "When selected from the EPG the current live programme cannot be watched as catchup until finished."
-msgstr ""
+msgstr "Quan se selecciona des de la guia, el programa en directe actual no es pot veure com a catchup fins que no s'acabi."
 
 #. help: Catchup - catchupOverrideMode
 msgctxt "#30709"
 msgid "Set the scope for overriding the catchup mode. Options are: [B]without catchup mode[/B] - Only include channels with no catchup mode set (except legacy SIP [I]timeshift[/I] catchup mode); [B]with catchup mode[/B] - Only include channels with catchup mode set (ignore those without a catchup mode); [B]with and without catchup mode (all channels)[/B] - Include all channels ignoring any catchup mode from the M3U."
-msgstr ""
+msgstr "Defineix l'abast de la sobreescriptura del mode de catchup. Les opcions són: [B]sense mode de catchup[/B] - Només s'inclouen els canals sense mode de catchup definit (excepte el mode de catchup antic de SIP [I]timeshift[/I]); [B]amb mode de catchup[/B] - Només s'inclouen els canals amb mode de catchup definit (s'ignoren els que no en tenen); [B]amb i sense mode de catchup (tots els canals)[/B] - S'inclouen tots els canals i s'ignora qualsevol mode de catchup del M3U."
 
 #. help: Catchup - catchupCorrection
 msgctxt "#30710"
 msgid "Adjust the time used for catchup stream URL generation by this value, from -12 hours to +14 hours. Useful for catchup streams which are geo mis-matched to the wrong time. Note that this value can be overridden by values in the M3U file."
-msgstr ""
+msgstr "Ajusta l'hora utilitzada per generar l'URL de les transmissions de catchup amb aquest valor, de -12 hores a +14 hores. És útil per a transmissions de catchup que, per la ubicació geogràfica, no coincideixen amb l'hora correcta. Tingueu en compte que aquest valor es pot sobreescriure amb valors del fitxer M3U."
 
 # empty strings from id 30710 to 307019
 #. help info - Timeshift
@@ -1023,98 +1078,98 @@ msgstr "Configuració de desplaçament temporal per posar en pausa/rebobinar i a
 #. help: Timeshift - timeshiftEnabled
 msgctxt "#30721"
 msgid "Enable the timeshift feature."
-msgstr ""
+msgstr "Habilita la funció de salts en el temps."
 
 #. help: Timeshift - timeshiftEnabledHttp
 msgctxt "#30722"
 msgid "Enable the timeshift feature for HTTP based streams. Will only apply to streams that do not select a specific inputstream addon for playback. . The inputstream.ffmpegdirect addon will be used for timeshift."
-msgstr ""
+msgstr "Habilita la funció de salts en el temps per a les transmissions basades en HTTP. Només s'aplicarà a les transmissions que no seleccionin un complement inputstream específic per a la reproducció. S'utilitzarà el complement inputstream.ffmpegdirect per als salts en el temps."
 
 #. help: Timeshift - timeshiftFFmpegdirectSettings
 msgctxt "#30723"
 msgid "Open settings dialog for inputstream.ffmpegdirect for modification of timeshift and other settings."
-msgstr ""
+msgstr "Obre el diàleg de configuració d'inputstream.ffmpegdirect per modificar els salts en el temps i altres opcions."
 
 #. help: Timeshift - timeshiftEnabledCustom
 msgctxt "#30724"
 msgid "If a stream_mode property is not specified along with an inputstream.ffmpegdirect property always add it for any supported stream types. Note that this setting has no effect on catchup VOD streams that are not live."
-msgstr ""
+msgstr "Si no s'especifica una propietat stream_mode juntament amb una propietat inputstream.ffmpegdirect, afegeix-la sempre per a qualsevol tipus de transmissió compatible. Tingueu en compte que aquesta opció no té cap efecte en les transmissions VOD de catchup que no són en directe."
 
 #. help: Timeshift - timeshiftEnabledAll
 msgctxt "#30725"
 msgid "Enable the timeshift feature for all streams. Will only apply to streams that do not select a specific inputstream addon for playback. The inputstream.ffmpegdirect addon will be used for timeshift."
-msgstr ""
+msgstr "Habilita la funció de salts en el temps per a totes les transmissions. Només s'aplicarà a les transmissions que no seleccionin un complement inputstream específic per a la reproducció. S'utilitzarà el complement inputstream.ffmpegdirect per als salts en el temps."
 
 #. help: Timeshift - timeshiftEnabledUdp
 msgctxt "#30726"
 msgid "Enable the timeshift feature for UDP based streams. Will only apply to streams that do not select a specific inputstream addon for playback. The inputstream.ffmpegdirect addon will be used for timeshift."
-msgstr ""
+msgstr "Habilita la funció de salts en el temps per a les transmissions basades en UDP. Només s'aplicarà a les transmissions que no seleccionin un complement inputstream específic per a la reproducció. S'utilitzarà el complement inputstream.ffmpegdirect per als salts en el temps."
 
 # empty strings from id 30727 to 30739
 #. help info - Other categories continued
 #. help: General - defaultproviderName
 msgctxt "#30740"
 msgid "If provided this value will be used as the provider name if one was not provided in the M3U. It can be used in combination with the provider mapping file which can supply type, icon path, country and language fields."
-msgstr ""
+msgstr "Si s'indica, aquest valor s'utilitzarà com a nom del proveïdor quan no se n'hagi indicat cap al M3U. Es pot utilitzar en combinació amb el fitxer d'assignació de proveïdors, que pot proporcionar els camps de tipus, camí de la icona, país i idioma."
 
 #. help: General - enableProviderMappings
 msgctxt "#30741"
 msgid "If enabled any provider name read from the M3U or the default provider name will be used to read further metadata from the mapping file. The metadata includes custom name, type, icon path, country and language."
-msgstr ""
+msgstr "Si s'habilita, qualsevol nom de proveïdor llegit del M3U o el nom de proveïdor predeterminat s'utilitzarà per llegir més metadades del fitxer d'assignació. Les metadades inclouen el nom personalitzat, el tipus, el camí de la icona, el país i l'idioma."
 
 #. help: General - providerMappingFile
 msgctxt "#30742"
 msgid "The config file to map provider names received from the M3U or the default provider name to custom name, icons etc. The default file is [I]providerMappings.xml[/I]."
-msgstr ""
+msgstr "El fitxer de configuració per assignar els noms de proveïdors rebuts del M3U o el nom de proveïdor predeterminat a un nom personalitzat, icones, etc. El fitxer predeterminat és [I]providerMappings.xml[/I]."
 
 #. help: Groups - groups
 msgctxt "#30743"
 msgid "Settings on customising channel groups."
-msgstr ""
+msgstr "Opcions per personalitzar els grups de canals."
 
 #. help: General - reloadOnLocalFileChange
 msgctxt "#30744"
 msgid "Reload the channels and EPG a few seconds after a local M3U or XMLTV file changes, without restarting the add-on. Useful when another add-on or script writes these files. Remote URLs are not checked."
-msgstr ""
+msgstr "Torna a carregar els canals i la guia uns segons després que canviï un fitxer M3U o XMLTV local, sense reiniciar el complement. És útil quan un altre complement o script escriu aquests fitxers. Els URL remots no es comproven."
 
 # empty strings from id 30744 to 30799
 #. help info - Media
 #. help-category: Media
 msgctxt "#30800"
 msgid "Settings related to VOD media."
-msgstr ""
+msgstr "Opcions relacionades amb els mitjans VOD."
 
 #. help: Media - mediaGroupByTitle
 msgctxt "#30801"
 msgid "If multiple entries exist with matching titles create a virtual folder to group them together."
-msgstr ""
+msgstr "Si hi ha diverses entrades amb títols coincidents, crea una carpeta virtual per agrupar-les."
 
 #. help: Media - mediaGroupBySeason
 msgctxt "#30802"
 msgid "If multiple entries exist with matching titles create a second virtual folder to group them together by season also if possible."
-msgstr ""
+msgstr "Si hi ha diverses entrades amb títols coincidents, crea una segona carpeta virtual per agrupar-les també per temporada, si és possible."
 
 #. help: Media - mediaTitleSeasonEpisode
 msgctxt "#30803"
 msgid "Prepend the season and episode numbers to the title."
-msgstr ""
+msgstr "Afegeix els números de temporada i d'episodi davant del títol."
 
 #. help: Media - mediaVODAsRecordings
 msgctxt "#30804"
 msgid "Show VOD as recordings if enabled. If disabled only M3U entries with media attributes will be shown as recordings."
-msgstr ""
+msgstr "Si s'habilita, mostra els VOD com a enregistraments. Si s'inhabilita, només es mostraran com a enregistraments les entrades M3U amb atributs de mitjans."
 
 #. label: Media - mediaEnabled
 msgctxt "#30805"
 msgid "If enabled, all IPTV media entries can be shown as PVR recordings. Otherwise, they appear as regular PVR channels."
-msgstr ""
+msgstr "Si s'habilita, totes les entrades de mitjans IPTV es poden mostrar com a enregistraments PVR. Altrament, apareixen com a canals PVR normals."
 
 #. label: Media - mediaM3UGroupPath
 msgctxt "#30806"
 msgid "Select how to use the M3U group title in the path. Note that it will only be used if a single group name is provided. The options are: [B]Never[/B] - Never use it; [B]Always append[/B] - Always append it; [B]When no media-dir is present[/B] - Only use the group title of the M3U when no media-dir is provided."
-msgstr ""
+msgstr "Seleccioneu com s'utilitza el títol del grup M3U al camí. Tingueu en compte que només s'utilitzarà si es proporciona un únic nom de grup. Les opcions són: [B]Mai[/B] - No s'utilitza mai; [B]Afegeix sempre[/B] - S'afegeix sempre; [B]Quan no hi ha cap media-dir[/B] - Només s'utilitza el títol del grup del M3U quan no es proporciona cap media-dir."
 
 #. label: Media - mediaForcePlaylist
 msgctxt "#30806"
 msgid "Force the full playlist to be media, regardless of what tags are present.  Since the introduction of multiple instances for PVR add-ons this option can be useful."
-msgstr ""
+msgstr "Força que tota la llista de reproducció sigui mitjans, independentment de les etiquetes que hi hagi.  Des de la introducció de les múltiples instàncies per als complements PVR, aquesta opció pot ser útil."
