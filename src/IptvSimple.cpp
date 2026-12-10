@@ -8,6 +8,7 @@
 #include "IptvSimple.h"
 
 #include "iptvsimple/InstanceSettings.h"
+#include "iptvsimple/XtreamCodes.h"
 #include "iptvsimple/utilities/Logger.h"
 #include "iptvsimple/utilities/TimeUtils.h"
 #include "iptvsimple/utilities/WebUtils.h"
@@ -284,6 +285,9 @@ PVR_ERROR IptvSimple::GetChannelStreamProperties(const kodi::addon::PVRChannel& 
 {
   if (GetChannel(channel, m_currentChannel))
   {
+    if (m_settings->GetM3UPathType() == PathType::XTREAM_CODES)
+      XtreamCodes::WaitForFreeConnection(m_settings);
+
     std::string streamURL = m_currentChannel.GetStreamURL();
 
     // This reset will have no effect if we tried to play an epg tag as live

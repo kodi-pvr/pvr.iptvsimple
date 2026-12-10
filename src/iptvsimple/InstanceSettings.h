@@ -109,6 +109,7 @@ namespace iptvsimple
     const std::string& GetM3UPath() const { return m_m3uPath; }
     const std::string& GetM3UUrl() const { return m_m3uUrl; }
     const std::string& GetXtreamServer() const { return m_xtreamServer; }
+    const std::string& GetXtreamBackupServers() const { return m_xtreamBackupServers; }
     const std::string& GetXtreamUsername() const { return m_xtreamUsername; }
     const std::string& GetXtreamPassword() const { return m_xtreamPassword; }
     const XtreamStreamFormat& GetXtreamStreamFormat() const { return m_xtreamStreamFormat; }
@@ -287,6 +288,7 @@ namespace iptvsimple
     std::string m_m3uPath;
     std::string m_m3uUrl;
     std::string m_xtreamServer;
+    std::string m_xtreamBackupServers;
     std::string m_xtreamUsername;
     std::string m_xtreamPassword;
     XtreamStreamFormat m_xtreamStreamFormat = XtreamStreamFormat::TS;

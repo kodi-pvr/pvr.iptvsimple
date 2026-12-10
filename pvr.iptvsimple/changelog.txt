@@ -1,3 +1,7 @@
+v22.7.1
+- Added backup servers for Xtream Codes logins
+- Wait for a free connection before opening an Xtream Codes stream
+
 v22.7.0
 - Added Xtream Codes login as a playlist location
 - Added option to reload when local M3U/XMLTV files change
