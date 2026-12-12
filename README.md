@@ -260,6 +260,39 @@ Addon settings for catchup:
 * **Buffer after programme end**: The amount of buffer to give after the playback end point of an EPG entry that will be watched as a video.
 * **Catchup only available on finished programmes**: When selected from the EPG the current live programme cannot be watched as catchup until finished.
 
+#### Resolver catchup mode
+
+For providers where the catchup stream needs values that only exist at playback time, e.g. a per-request manifest URL or DRM license token, so they can't be written into the M3U. This mode is only available via `catchup="resolver"` in the M3U, not in the settings.
+
+The `catchup-source` points to a resolver: a small HTTP service you run yourself, which talks to your provider. When a programme is played from the EPG, the [catchup format specifiers](#catchup-format-specifiers) in the `catchup-source` are substituted and the URL is fetched. The resolver answers with plain text, one `key=value` pair per line:
+
+- `streamUrl`: the URL to play. Required.
+- Any other key is added to the stream properties as-is, after the channel's `#KODIPROP` values, so it must be the full property name, e.g. `inputstream.adaptive.license_key`.
+- Values can't contain line breaks.
+
+If the request fails or the response has no `streamUrl`, an error is logged and the programme won't play.
+
+Example M3U entry, with the properties that never change set via `#KODIPROP`:
+
+```
+#EXTINF:-1 tvg-id="ch1" catchup="resolver" catchup-days="7" catchup-source="http://127.0.0.1:8090/resolve?channel=ch1&start={utc}&end={utcend}",Channel 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+https://cdn.example.com/live/ch1/manifest.mpd
+```
+
+Request and response for a programme from 10:00 to 11:00 UTC on 10 December 2025:
+
+```
+GET http://127.0.0.1:8090/resolve?channel=ch1&start=1765360800&end=1765364400
+
+streamUrl=https://cdn.example.com/catchup/ch1/manifest.mpd?start=1765360800&end=1765364400
+inputstream.adaptive.license_type=com.widevine.alpha
+inputstream.adaptive.license_key=https://license.example.com/widevine|Authorization=Bearer%20abc&Content-Type=application/octet-stream|R{SSM}|
+```
+
+A provider-agnostic template resolver to start from: [pvr.iptvsimple-resolver-template](https://github.com/hkoeck/pvr.iptvsimple-resolver-template).
+
 ### Advanced
 Advanced settings such as multicast relays.
 
@@ -461,6 +494,8 @@ http://path-to-stream/live/channel-o.mkv
 #WEBPROP:web-regex="([^"]+\.m3u8)"
 #WEBPROP:web-headers=user-agent:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36&referer:https://google.com/
 @http://path-to-stream/live/channel-p.html|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+#EXTINF:-1 catchup="resolver" catchup-source="http://127.0.0.1:8090/resolve?channel=q&start={utc}&end={utcend}",Channel Q
+http://path-to-stream/live/channel-q.mpd
 ```
 
 *Explanation for Catchup entries*
@@ -479,6 +514,7 @@ http://path-to-stream/live/channel-o.mkv
 - For `Channel M` this is a tv media entry specified by the `media` attribute on the M3U entry.
 - For `Channel N` this is a radio media entry of size 102400000 bytes.
 - For `Channel O` this is a tv media entry specifying a directory path.
+- For `Channel Q` this is an example of a resolver style entry: at playback time the `catchup-source` is fetched and its response supplies the stream URL and properties, see [Resolver catchup mode](#resolver-catchup-mode).
 
 *Channel k Plugin example:*
 
@@ -522,8 +558,8 @@ http://path-to-stream/live/channel-z.ts
   - `tvg-logo`: A URL pointing to the logo for this channel. For relative URLs `.png` will be appended if not provided, absolute URLs will not be modified.
   - `radio`: If the value matches "true" (case insensitive) this is a radio channel.
   - `tvg-shift`: Channel specific timezone shift value in hours for epg entries.
-  - `catchup`: Which mode of catchup to use. Supported modes of `default` and `append`. Required unless the setting `All channels support catchup` is enabled.
-  - `catchup-source`: Can contain the full catchup URL (complete with format specifiers) if in `default` mode. Or if the mode is `append` just the query string with format specifiers which will be appended to the channel URL. If omitted the `Query format string` from settings will be appended.
+  - `catchup`: Which mode of catchup to use. Supported modes of `default` and `append`. For `resolver` see [Resolver catchup mode](#resolver-catchup-mode). Required unless the setting `All channels support catchup` is enabled.
+  - `catchup-source`: Can contain the full catchup URL (complete with format specifiers) if in `default` mode. Or if the mode is `append` just the query string with format specifiers which will be appended to the channel URL. If omitted the `Query format string` from settings will be appended. In `resolver` mode it is the URL of the resolver.
   - `catchup-days`: The number of days in the past catchup is available for.
   - `catchup-correction`: A correction to the time used for catchup stream URL generation. Useful for catchup streams which are geo mis-matched to the wrong time.
   - `provider`: The name that idenitifes this provider and can be used for any provider mappings if required. No other provider tags are valid if this tag is omitted.
