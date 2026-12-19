@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-06 01:18+0000\n"
-"Last-Translator: Kai Sommerfeld <ksooo@users.noreply.kodi.weblate.cloud>\n"
+"PO-Revision-Date: 2026-12-18 08:17+0000\n"
+"Last-Translator: enterthedragon <julian@hotmail.de>\n"
 "Language-Team: German <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-iptvsimple/de_de/>\n"
 "Language: de_de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi PVR addon for IPTV support."
@@ -437,27 +437,27 @@ msgstr "Groß-/Kleinschreibung für EPG Sender-IDs ignorieren"
 #. label-group: General - M3U Startup Check
 msgctxt "#30078"
 msgid "M3U Startup Check"
-msgstr ""
+msgstr "M3U-Startprüfung"
 
 #. label: Catchup - connectCheckTimoutSecs
 msgctxt "#30079"
 msgid "Timeout for check"
-msgstr ""
+msgstr "Timeout für Prüfung"
 
 #. label: Catchup - connectCheckIntervalSecs
 msgctxt "#30080"
 msgid "Interval for check"
-msgstr ""
+msgstr "Intervall für Prüfung"
 
 #. label-option: General - m3uPathType
 msgctxt "#30081"
 msgid "Xtream Codes login"
-msgstr ""
+msgstr "Xtream-Codes-Anmeldung"
 
 #. label: General - xtreamServer
 msgctxt "#30082"
 msgid "Server URL"
-msgstr ""
+msgstr "Server-URL"
 
 #. label: General - xtreamUsername
 msgctxt "#30083"
@@ -472,7 +472,7 @@ msgstr "Passwort"
 #. label: General - xtreamStreamFormat
 msgctxt "#30085"
 msgid "Stream format"
-msgstr ""
+msgstr "Stream-Format"
 
 #. label-option: General - xtreamStreamFormat
 msgctxt "#30086"
@@ -483,6 +483,11 @@ msgstr "MPEG-TS"
 msgctxt "#30087"
 msgid "HLS"
 msgstr "HLS"
+
+#. label: General - xtreamBackupServers
+msgctxt "#30088"
+msgid "Backup servers"
+msgstr "Ersatzserver"
 
 # empty strings from id 30075 to 30099
 #. label-category: catchup
@@ -692,7 +697,7 @@ msgstr "Erzwingen, dass alle M3U-Einträge Medien sind"
 #. label: General - reloadOnLocalFileChange
 msgctxt "#30161"
 msgid "Reload when local files change"
-msgstr ""
+msgstr "Neu laden, wenn lokale Dateien geändert werden"
 
 # empty strings from id 30128 to 30449
 #. label: TV
@@ -734,7 +739,7 @@ msgstr "Allgemeine Einstellungen, die für das Funktionieren des Addons benötig
 #. help: General - m3uPathType
 msgctxt "#30601"
 msgid "Select where to find the M3U resource. The options are: [B]Local path[/B] - A path to an M3U file whether it be on the device or the local network; [B]Remote path[/B] - A URL specifying the location of the M3U file; [B]Xtream Codes login[/B] - Load the live channels of an Xtream Codes account using its server URL, username and password. Xtream Codes channels are handled as an M3U playlist, so settings that mention M3U apply to them too."
-msgstr ""
+msgstr "Festlegen, wo die M3U-Ressource zu finden ist. Die Optionen sind: [B]Lokaler Dateipfad[/B] - Ein Pfad zu einer M3U-Datei auf dem Gerät oder im lokalen Netzwerk; [B]Dateipfad im Netz[/B] - Eine URL, die den Speicherort der M3U-Datei angibt; [B]Xtream-Codes-Anmeldung[/B] - Lädt die Live-Sender eines Xtream-Codes-Kontos über dessen Server-URL, Benutzername und Passwort. Xtream-Codes-Sender werden wie eine M3U-Wiedergabeliste behandelt, daher gelten Einstellungen mit M3U-Bezug auch für sie."
 
 #. help: General - m3uPath
 msgctxt "#30602"
@@ -878,32 +883,37 @@ msgstr "Groß-/Kleinschreibung für EPG Sender-IDs (auch bekannt als tvg-id's) i
 #. help: EPG Settings - connectionCheckTimeoutSecs
 msgctxt "#30628"
 msgid "When checking for a valid M3U file, the length of time to wait before timing out the attempt."
-msgstr ""
+msgstr "Beim Prüfen auf eine gültige M3U-Datei die Zeitdauer, die bis zum Timeout des Versuchs gewartet wird."
 
 #. help: EPG Settings - connectionCheckIntervalSecs
 msgctxt "#30629"
 msgid "When checking for a valid M3U file, the length of time to wait between attempts. Note that a valid file will only be checked for on startup and once a valid file is found all checks stop."
-msgstr ""
+msgstr "Beim Prüfen auf eine gültige M3U-Datei die Wartezeit zwischen den Versuchen. Hinweis: Eine gültige Datei wird nur beim Start geprüft, und sobald eine gültige Datei gefunden wurde, stoppen alle Prüfungen."
 
 #. help: General - xtreamServer
 msgctxt "#30630"
 msgid "If location is [B]Xtream Codes login[/B] this setting must contain the server URL given by the provider, e.g. http://example.com:8080."
-msgstr ""
+msgstr "Wenn der Ort [B]Xtream-Codes-Anmeldung[/B] ist, muss diese Einstellung die vom Anbieter angegebene Server-URL enthalten, z. B. http://example.com:8080."
 
 #. help: General - xtreamUsername
 msgctxt "#30631"
 msgid "If location is [B]Xtream Codes login[/B] this setting must contain the account username."
-msgstr ""
+msgstr "Wenn der Ort [B]Xtream-Codes-Anmeldung[/B] ist, muss diese Einstellung den Benutzernamen des Kontos enthalten."
 
 #. help: General - xtreamPassword
 msgctxt "#30632"
 msgid "If location is [B]Xtream Codes login[/B] this setting must contain the account password."
-msgstr ""
+msgstr "Wenn der Ort [B]Xtream-Codes-Anmeldung[/B] ist, muss diese Einstellung das Passwort des Kontos enthalten."
 
 #. help: General - xtreamStreamFormat
 msgctxt "#30633"
 msgid "The stream format to request for channels and catchup. [B]MPEG-TS[/B] is supported by most providers; [B]HLS[/B] may be needed if the provider does not allow MPEG-TS for the account."
-msgstr ""
+msgstr "Das Stream-Format, das für Sender und Aufholen angefordert wird. [B]MPEG-TS[/B] wird von den meisten Anbietern unterstützt; [B]HLS[/B] kann erforderlich sein, wenn der Anbieter MPEG-TS für das Konto nicht zulässt."
+
+#. help: General - xtreamBackupServers
+msgctxt "#30634"
+msgid "Other server URLs for the same account given by the provider, separated by commas. If the server in use can't be reached, the first one that answers is used instead."
+msgstr "Weitere, durch Kommas getrennte Server-URLs für dasselbe Konto, die vom Anbieter angegeben wurden. Wenn der verwendete Server nicht erreichbar ist, wird stattdessen der erste antwortende Server verwendet."
 
 # empty strings from id 30627 to 30639
 #. help info - Channel Logos
@@ -1130,7 +1140,7 @@ msgstr "Einstellungen für Sendergruppen."
 #. help: General - reloadOnLocalFileChange
 msgctxt "#30744"
 msgid "Reload the channels and EPG a few seconds after a local M3U or XMLTV file changes, without restarting the add-on. Useful when another add-on or script writes these files. Remote URLs are not checked."
-msgstr ""
+msgstr "Lädt die Sender und den EPG einige Sekunden nach einer Änderung einer lokalen M3U- oder XMLTV-Datei neu, ohne das Addon neu zu starten. Nützlich, wenn ein anderes Addon oder Skript diese Dateien schreibt. Remote-URLs werden nicht geprüft."
 
 # empty strings from id 30744 to 30799
 #. help info - Media

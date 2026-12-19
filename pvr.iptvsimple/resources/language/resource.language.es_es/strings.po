@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-10 01:07+0000\n"
+"PO-Revision-Date: 2026-12-19 11:50+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-iptvsimple/es_es/>\n"
 "Language: es_es\n"
@@ -15,11 +15,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi PVR addon for IPTV support."
-msgstr "Complemento PVR de Kodi para soporte IPTV."
+msgstr "Addon PVR de Kodi para soporte IPTV."
 
 msgctxt "Addon Description"
 msgid "IPTV Simple PVR Client support m3u playlists, streaming of Live TV for multicast/unicast sources, listening to Radio channels and EPG.[CR]    [CR]For documentation visit: https://github.com/kodi-pvr/pvr.iptvsimple/blob/Matrix/README.md[CR]    "
@@ -76,7 +76,7 @@ msgstr "Proveedores"
 #. label: Channels - defaultProviderName
 msgctxt "#30007"
 msgid "Default provider name"
-msgstr "Nombre predeterminado del proveedor"
+msgstr "Nombre por defecto del proveedor"
 
 #. label: Channels - enableProviderMappings
 msgctxt "#30008"
@@ -157,7 +157,7 @@ msgstr "URL XMLTV"
 #. label: EPG Settings - epgTSOverride
 msgctxt "#30023"
 msgid "Apply time shift to all channels"
-msgstr "Aplicar TimeShift a todos los canales"
+msgstr "Aplicar timeshift a todos los canales"
 
 #. label: EPG Settings - epgTimeShift
 msgctxt "#30024"
@@ -198,12 +198,12 @@ msgstr "Logotipos de Canales"
 #. label: Channel Logos - logoPath
 msgctxt "#30031"
 msgid "Channel logos folder"
-msgstr "Carpeta de Logotipos de Canales"
+msgstr "Carpeta de logotipos de canales"
 
 #. label: Channel Logos - logoBaseUrl
 msgctxt "#30032"
 msgid "Channel logos base URL"
-msgstr "URL base de Logotipos de Canales"
+msgstr "URL base de logotipos de canales"
 
 #. label-group: General - Radio Groups
 msgctxt "#30033"
@@ -246,7 +246,7 @@ msgstr "Número de grupos de TV"
 #. label-group: Channel Logos - XMLTV Logos Options
 msgctxt "#30040"
 msgid "XMLTV Logos Options"
-msgstr "Opciones de logos XMLTV"
+msgstr "Opciones de Logos XMLTV"
 
 #. label: Channel Logos - logoFromEpg
 msgctxt "#30041"
@@ -312,7 +312,7 @@ msgstr "Ruta de géneros"
 #. label: Genres - genresUrl
 msgctxt "#30053"
 msgid "Genres URL"
-msgstr "URL de géneros"
+msgstr "URL de Géneros"
 
 #. label: Channels - customTvGroupsFile
 msgctxt "#30054"
@@ -432,12 +432,12 @@ msgstr "Grupos"
 #. label: EPG Settings - epgIgnoreCaseForChannelIds
 msgctxt "#30077"
 msgid "Ignore Case for EPG Channel IDs"
-msgstr "Ignorar mayúscula y minúsculas en los ID de canal EPG"
+msgstr "Ignorar Mayúscula y Minúsculas en los ID de Canal EPG"
 
 #. label-group: General - M3U Startup Check
 msgctxt "#30078"
 msgid "M3U Startup Check"
-msgstr "Comprobación de arranque M3U"
+msgstr "Comprobación de Arranque M3U"
 
 #. label: Catchup - connectCheckTimoutSecs
 msgctxt "#30079"
@@ -457,7 +457,7 @@ msgstr "Acceso a Xtream Codes"
 #. label: General - xtreamServer
 msgctxt "#30082"
 msgid "Server URL"
-msgstr "URL del servidor"
+msgstr "URL del Servidor"
 
 #. label: General - xtreamUsername
 msgctxt "#30083"
@@ -483,6 +483,11 @@ msgstr "MPEG-TS"
 msgctxt "#30087"
 msgid "HLS"
 msgstr "HLS"
+
+#. label: General - xtreamBackupServers
+msgctxt "#30088"
+msgid "Backup servers"
+msgstr "Servidores de respaldo"
 
 # empty strings from id 30075 to 30099
 #. label-category: catchup
@@ -600,7 +605,7 @@ msgstr "Activar timeshift"
 #. label: Timeshift - timeshiftEnabledHttp
 msgctxt "#30122"
 msgid "Enable timeshift for HTTP based streams"
-msgstr "Activar Timeshift para transmisiones basadas en HTTP"
+msgstr "Activar timeshift para transmisiones basadas en HTTP"
 
 #. label: Timeshift - timeshiftFFmpegdirectSettings
 msgctxt "#30123"
@@ -637,7 +642,7 @@ msgstr "Corrección catchup"
 #. group-label: Media - Media
 msgctxt "#30150"
 msgid "Media"
-msgstr "Medios"
+msgstr "Contenido"
 
 #. label: Media - mediaGroupByTitle
 msgctxt "#30151"
@@ -657,12 +662,12 @@ msgstr "Incluir temporada y número de episodio en el título"
 #. label: Media - mediaVODAsRecordings
 msgctxt "#30154"
 msgid "Include VODs as media"
-msgstr "Incluir VOD como medios"
+msgstr "Incluir VOD como contenido"
 
 #. label: Media - mediaEnabled
 msgctxt "#30155"
 msgid "Show Media as recordings"
-msgstr "Mostrar medios como grabaciones"
+msgstr "Mostrar contenido como grabaciones"
 
 #. label: Media - mediaUseM3UGroupForGrouping
 msgctxt "#30156"
@@ -682,12 +687,12 @@ msgstr "Añadir siempre"
 #. label-option: Media - mediaEnabled - ONLY_IF_EMPTY
 msgctxt "#30159"
 msgid "When no media-dir is present"
-msgstr "Si no hay directorio de medios presente"
+msgstr "Si no hay directorio de contenido presente"
 
 #. label: Media - mediaForcePlaylist
 msgctxt "#30160"
 msgid "Force all M3U entries to be media"
-msgstr "Forzar que todas las entradas M3U sean medios"
+msgstr "Forzar que todas las entradas M3U sean contenido"
 
 #. label: General - reloadOnLocalFileChange
 msgctxt "#30161"
@@ -714,12 +719,12 @@ msgstr "Error inputstream"
 #. notification: Inputstreams
 msgctxt "#30501"
 msgid "The %s addon is not installed."
-msgstr "El add-on %s no está instalado."
+msgstr "El Addon %s no está instalado."
 
 #. notification: Inputstreams
 msgctxt "#30502"
 msgid "The %s addon is not enabled."
-msgstr "El add-on %s no está activado."
+msgstr "El Addon %s no está activado."
 
 #. ############
 #. help info #
@@ -728,7 +733,7 @@ msgstr "El add-on %s no está activado."
 #. help-category: General
 msgctxt "#30600"
 msgid "General settings required for the addon to function."
-msgstr "Ajustes generales necesarios para que el complemento funcione."
+msgstr "Ajustes generales necesarios para que el Addon funcione."
 
 #. help: General - m3uPathType
 msgctxt "#30601"
@@ -738,12 +743,12 @@ msgstr "Determina dónde está el recurso M3U. Las opciones son:[B]Ruta local[/B
 #. help: General - m3uPath
 msgctxt "#30602"
 msgid "If location is [B]Local path[/B] this setting must contain a valid path for the addon to function."
-msgstr "Si la ubicación es [B]Ruta local[/B] este parámetro debe contener una ruta válida para que el complemento funcione."
+msgstr "Si la ubicación es [B]Ruta local[/B] este parámetro debe contener una ruta válida para que el Addon funcione."
 
 #. help: General - m3uUrl
 msgctxt "#30603"
 msgid "If location is [B]Remote path[/B] this setting must contain a valid URL for the addon to function."
-msgstr "Si la ubicación es [B]Ruta remota[/B], esta opción debe contener una URL válida para que el complemento funcione."
+msgstr "Si la ubicación es [B]Ruta remota[/B], esta opción debe contener una URL válida para que el Addon funcione."
 
 #. help: General - m3uCache
 msgctxt "#30604"
@@ -763,7 +768,7 @@ msgstr "Ignorar cualquier etiqueta 'tvg-chno' y numerar los canales solo por el 
 #. help: General - m3uRefreshMode
 msgctxt "#30607"
 msgid "Select the auto refresh mode for the M3U/XMLTV files. Note that caching is disabled if auto refresh is used. The options are: [B]Disabled[/B] - Don't auto refresh the files; [B]Repeated refresh[/B] - Refresh the files on a minute based interval; [B]Once per day[/B] - Refresh the files once per day."
-msgstr "Seleccionar el modo de actualización automática para los archivos M3U/XMLTV. Tenga en cuenta que el almacenamiento en caché se desactiva si se utiliza la actualización automática. Las opciones son: [B]Desactivado[/B] - No actualizar automáticamente los archivos; [B]Actualizar repetidamente[/B] - Actualizar los archivos cada minuto; [B]Una vez al día[/B] - Actualizar los archivos una vez al día."
+msgstr "Seleccionar el modo de actualización automática para los archivos M3U/XMLTV. Hay que tener en cuenta que el almacenamiento en caché se desactiva si se utiliza la actualización automática. Las opciones son: [B]Desactivado[/B] - No actualizar automáticamente los archivos; [B]Actualizar repetidamente[/B] - Actualizar los archivos cada minuto; [B]Una vez al día[/B] - Actualizar los archivos una vez al día."
 
 #. help: General - m3uRefreshIntervalMins
 msgctxt "#30608"
@@ -792,7 +797,7 @@ msgstr "Elegir uno de los tres modos siguientes: [B]Todos los grupos[/B] Cargar 
 #. help: Channels - fiveTvGroup
 msgctxt "#30612"
 msgid "If the previous option has been has been set to 'Some groups' you need to specify a TV group to be loaded from the M3U file. Please note that this is the group name as shown in the group-title attribute (i.e. 'UK (TV)'). This setting is case-sensitive."
-msgstr "Si la opción anterior se ha configurado como 'Algunos grupos', debe especificar un grupo de TV que se cargará desde el archivo M3U. Tenga en cuenta que se trata del nombre del grupo tal y como aparece en el atributo group-title (es decir, 'UK (TV)'). Este ajuste distingue entre mayúsculas y minúsculas."
+msgstr "Si la opción anterior se ha configurado como 'Algunos grupos', hay que especificar un grupo de TV que se cargará desde el archivo M3U. Hay que tener en cuenta que se trata del nombre del grupo tal y como aparece en el atributo group-title (es decir, 'UK (TV)'). Este ajuste distingue entre mayúsculas y minúsculas."
 
 #. help: Channels - radioGroupMode
 msgctxt "#30613"
@@ -806,22 +811,22 @@ msgstr "Elegir uno de los tres modos siguientes: [B]Todos los grupos[/B] Cargar 
 #. help: Channels - fiveRadioGroup
 msgctxt "#30614"
 msgid "If the previous option has been has been set to 'Some groups' you need to specify a Radio group to be fetched from the M3U file. Please not that this is the group name as shown on the group-title attribute (i.e. 'UK (Radio)'). This setting is case-sensitive."
-msgstr "Si la opción anterior se ha configurado como 'Algunos grupos', deberá especificar un grupo de radio para obtenerlo del archivo M3U. Tenga en cuenta que se trata del nombre del grupo tal y como aparece en el atributo group-title (es decir, 'UK (Radio)'). Esta configuración distingue entre mayúsculas y minúsculas."
+msgstr "Si la opción anterior se ha configurado como 'Algunos grupos', hay que especificar un grupo de radio para obtenerlo del archivo M3U. Hay que tener en cuenta que se trata del nombre del grupo tal y como aparece en el atributo group-title (es decir, 'UK (Radio)'). Esta configuración distingue entre mayúsculas y minúsculas."
 
 #. help: Channels - customTvGroupsFile
 msgctxt "#30615"
 msgid "The file used to load the custom TV groups. The default file is `customTVGroups-example.xml`."
-msgstr "El archivo utilizado para cargar los grupos de TV personalizados. El archivo predeterminado es `customTVGroups-example.xml`."
+msgstr "El archivo utilizado para cargar los grupos de TV personalizados. El archivo por defecto es `customTVGroups-example.xml`."
 
 #. help: Channels - customRadioGroupsFile
 msgctxt "#30616"
 msgid "The file used to load the custom Radio groups. The default file is `customRadioGroups-example.xml`."
-msgstr "El archivo utilizado para cargar los grupos de radio personalizados. El archivo predeterminado es `customRadioGroups-example.xml`."
+msgstr "El archivo utilizado para cargar los grupos de radio personalizados. El archivo por defecto es `customRadioGroups-example.xml`."
 
 #. help: Channels - numTvGroups
 msgctxt "#30617"
 msgid "The number of TV groups to load when `Some groups` is the selected mode. Up to 5 can be chosen. If more than 5 are required the 'Custom groups' mode should be used instead."
-msgstr "El número de grupos de TV que se cargarán cuando el modo seleccionado sea `Algunos grupos`. Se pueden elegir hasta 5. Si necesita más de 5, utilice el modo 'Grupos personalizados'."
+msgstr "El número de grupos de TV que se cargan cuando el modo seleccionado es `Algunos grupos`. Se pueden elegir hasta 5. Si se necesitan más de 5, usar el modo 'Grupos personalizados'."
 
 #. help: Channels - numRadioGroups
 msgctxt "#30618"
@@ -837,7 +842,7 @@ msgstr "Sólo los canales de radio que pertenezcan a grupos (es decir, que tenga
 #. help-category: EPG Settings
 msgctxt "#30620"
 msgid "Settings related to the EPG. Note that Kodi will only load the EPG data when it needs to. The add-on will force a load of the EPG data regardless of whether or not Kodi requests it if either catchup is enabled or XMLTV logos are required."
-msgstr "Ajustes relacionados con la EPG. Tenga en cuenta que Kodi sólo cargará los datos de la EPG cuando sea necesario. El complemento forzará una carga de los datos de la EPG independientemente de si Kodi lo solicita o no, si catchup está activado o se requieren logotipos XMLTV."
+msgstr "Ajustes relacionados con la EPG. Hay que tener en cuenta que Kodi sólo cargará los datos de la EPG cuando sea necesario. El Addon forzará una carga de los datos de la EPG independientemente de si Kodi lo solicita o no, si catchup está activado o se requieren logotipos XMLTV."
 
 #. help: EPG Settings - epgPathType
 msgctxt "#30621"
@@ -857,7 +862,7 @@ msgstr "Si la ubicación es [B]Ruta remota[/B] este parámetro debe contener una
 #. help: EPG Settings - epgCache
 msgctxt "#30624"
 msgid "If location is [B]Remote path[/B] select whether or not the the XMLTV file should be cached locally."
-msgstr "Si la ubicación es [B]Ruta remota[/B], seleccione si el archivo XMLTV debe almacenarse en caché localmente o no."
+msgstr "Si la ubicación es [B]Ruta remota[/B], seleccionar si el archivo XMLTV se guarda en caché localmente o no."
 
 #. help: EPG Settings - epgTimeShift
 msgctxt "#30625"
@@ -867,7 +872,7 @@ msgstr "Ajustar las horas de la EPG con este valor, de -12 horas a +14 horas."
 #. help: EPG Settings - epgTSOverside
 msgctxt "#30626"
 msgid "Whether or not to override the time shift for all channels with `EPG time shift`. If not enabled `EPG time shift` plus the individual time shift per channel (if available) will be used."
-msgstr "Determina si sobreescribe el TimeShift para todos los canales con 'TimeShift EPG'. Si no esta activo 'TimeShift EPG' se usara el TimeShift individual para cada canal (si estuviera disponible)."
+msgstr "Indica si se sustituye el TimeShift de todos los canales por `TimeShift de EPG`. Si no está activado, se usará `TimeShift de EPG` más el TimeShift individual de cada canal (si está disponible)."
 
 #. help: EPG Settings - epgIgnoreCaseForChannelIds
 msgctxt "#30627"
@@ -903,6 +908,11 @@ msgstr "Si la ubicación es [B]Acceso Xtream Codes[/B] este ajuste debe ser la c
 msgctxt "#30633"
 msgid "The stream format to request for channels and catchup. [B]MPEG-TS[/B] is supported by most providers; [B]HLS[/B] may be needed if the provider does not allow MPEG-TS for the account."
 msgstr "El formato del stream para pedir los canales y el contenido. [B]MPEG-TS[/B] es soportado por la mayoría de los proveedores; [B]HLS[/B] puede ser necesario si el proveedor no permite MPEG-TS para esta cuenta."
+
+#. help: General - xtreamBackupServers
+msgctxt "#30634"
+msgid "Other server URLs for the same account given by the provider, separated by commas. If the server in use can't be reached, the first one that answers is used instead."
+msgstr "Otras URLs de servidores de la misma cuenta proporcionadas por el proveedor, separadas por comas. Si el servidor en uso no es alcanzable, se usará el primero que responda."
 
 #. help info - Channel Logos
 #. help-category: Channel Logos
@@ -944,7 +954,7 @@ msgstr "Ajustes relacionados con géneros."
 #. help: Genres - useEpgGenreText
 msgctxt "#30661"
 msgid "If enabled, and a genre mapping file is used to get a genre type and sub type use the EPG's genre text (i.e. 'category' text) for the genre instead of the kodi default text."
-msgstr "Si está activado, y se utiliza un archivo de asignación de género para obtener un tipo y subtipo de género, utilice el texto de género de la EPG (es decir, el texto de \"categoría\") para el género en lugar del texto predeterminado de kodi."
+msgstr "Si está activado y se usa un archivo de asignación de géneros para obtener el tipo y el subtipo de género, usar el texto de género de la EPG (es decir, el texto de 'categoría') en lugar del texto por defecto de Kodi."
 
 #. help: Genres - genresPathType
 msgctxt "#30662"
@@ -991,7 +1001,7 @@ msgstr "Utilizar inputstream.adaptive en lugar de libavformat de ffmpeg para tra
 #. help: Advanced - useFFmpegReconnect
 msgctxt "#30685"
 msgid "Note this can only apply to http/https streams that are processed by libavformat (e.g. M3u8/HLS). Using libavformat can be specified in an M3U file by setting the property `inputstream` as `inputstream.ffmpeg` for kodi's internal implementation or `inputstream.ffmpegdirect` for addon version. I.e. adding the line: `#KODIPROP:inputstream=inputstream.ffmpeg`. If this option is not enabled it can still be enabled per stream/channel by adding a kodi property, i.e.: `#KODIPROP:http-reconnect=true`."
-msgstr "Tenga en cuenta que esto sólo puede aplicarse a transmisiones http/https que son procesadas por libavformat (p. ej. M3u8/HLS). El uso de libavformat se puede especificar en un archivo M3U estableciendo la propiedad `inputstream` como `inputstream.ffmpeg` para la implementación interna de kodi o `inputstream.ffmpegdirect` para la versión del complemento. Es decir, añadiendo la línea: `#KODIPROP:inputstream=inputstream.ffmpeg`. Si esta opción no está activada, puede ser activada por transmisión/canal añadiendo una propiedad kodi, es decir: `#KODIPROP:http-reconnect=true`."
+msgstr "Hay que tener en cuenta que esto sólo puede aplicarse a transmisiones http/https que son procesadas por libavformat (p. ej. M3u8/HLS). El uso de libavformat se puede especificar en un archivo M3U estableciendo la propiedad `inputstream` como `inputstream.ffmpeg` para la implementación interna de kodi o `inputstream.ffmpegdirect` para la versión del Addon. Es decir, añadiendo la línea: `#KODIPROP:inputstream=inputstream.ffmpeg`. Si esta opción no está activada, puede ser activada por transmisión/canal añadiendo una propiedad kodi, es decir: `#KODIPROP:http-reconnect=true`."
 
 #. help: Advanced - defaultUserAgent
 msgctxt "#30686"
@@ -1001,44 +1011,44 @@ msgstr "Utilizar este User-Agent si no hay uno suministrado como propiedad o com
 #. help: Advanced - defaultInputstream
 msgctxt "#30687"
 msgid "Use this inputsream as the default if there is not one supplied as a property (KODIPROP) of the channel. Use with care as this will disable any use of the addon's default stream inspection behaviour. Note that for `inputstream.ffmpegdirect` if both `mimetype` and `inputstream.ffmpegdirect.manifest_type` are unset stream inspection will still occur if required."
-msgstr "Utilizar esta entrada por defecto si no hay una suministrada como propiedad (KODIPROP) del canal. Utilícelo con cuidado ya que esto desactivará cualquier uso del comportamiento de inspección de transmisiones por defecto del complemento. Tenga en cuenta que para `inputstream.ffmpegdirect` si tanto `mimetype` como `inputstream.ffmpegdirect.manifest_type` están desactivados, la inspección de la transmisión seguirá ocurriendo si es necesario."
+msgstr "Usar este inputstream por defecto si el canal no tiene uno indicado como propiedad (KODIPROP). Usar con cuidado, ya que desactiva el comportamiento de inspección de transmisiones por defecto del Addon. Hay que tener en cuenta que, para `inputstream.ffmpegdirect`, si `mimetype` e `inputstream.ffmpegdirect.manifest_type` no están definidos, la inspección de la transmisión se seguirá haciendo si es necesario."
 
 #. help: Advanced - defaultMimeType
 msgctxt "#30688"
 msgid "Use this MIME type as the default if there is not one supplied as a property (KODIPROP) of the channel. Use with care as this will disable any use of the addon's default stream inspection behaviour."
-msgstr "Utilizar este tipo MIME por defecto si no hay uno suministrado como propiedad (KODIPROP) del canal. Utilícelo con cuidado, ya que deshabilitará cualquier uso del comportamiento predeterminado de inspección de transmisiones del complemento."
+msgstr "Utilizar este tipo MIME por defecto si no hay uno suministrado como propiedad (KODIPROP) del canal. Utilícelo con cuidado, ya que deshabilitará cualquier uso del comportamiento por defecto de inspección de transmisiones del Addon."
 
 # empty strings from id 30689 to 30699
 #. help info - Catchup
 #. help-category: Catchup
 msgctxt "#30700"
 msgid "Catchup settings for viewing archived live programmes. Allows the option of 'Play programme' when viewing EPG entry info."
-msgstr "Configuración de catchup para ver programas en directo archivados. Permite la opción de \"Reproducir programa\" al ver la información de entrada de la EPG."
+msgstr "Ajustes de catchup para ver programas en directo archivados. Permite la opción 'Reproducir programa' al ver la información de una entrada de la EPG."
 
 #. help: Catchup - enableCatchup
 msgctxt "#30701"
 msgid "Should be enabled if there are channels supporting catchup in your M3U list."
-msgstr "Debería estar activado si hay canales que admiten catchup en tu lista M3U."
+msgstr "Debería activarse si hay canales que admiten catchup en la lista M3U."
 
 #. help: Catchup - catchupQueryFormat
 msgctxt "#30702"
 msgid "A query format string (provider dependent) allowing timestamp information to be appended to a URL to denote when to catchup from. E.g. `&cutv={Y}-{m}-{d}T{H}:{M}:{S}`, which allows year, month, day, hour minute and second to be inserted to give: `&cutv=2019-11-26T22:00:32`. If the M3U entry using has a catchup mode of 'default' or 'append' and a 'catchup-source' tag is provided in the M3U entry this setting will be ignored."
-msgstr "Una cadena con formato de consulta (dependiente del proveedor) que permite añadir información de fecha y hora a una URL para indicar el momento a partir del cual se debe hacer catchup. Por ejemplo, `&cutv={Y}-{m}-{d}T{H}:{M}:{S}`, que permite insertar el año, el mes, el día, la hora, los minutos y los segundos: `&cutv=2019-11-26T22:00:32`. Si la entrada M3U utilizada tiene un modo de captura \"predeterminado\" o \"añadir\" y se proporciona una etiqueta \"catchup-source\" en la entrada M3U, esta configuración se ignorará."
+msgstr "Una cadena de formato de consulta (depende del proveedor) que permite añadir información de fecha y hora a una URL para indicar desde cuándo hacer catchup. P. ej. `&cutv={Y}-{m}-{d}T{H}:{M}:{S}`, que permite insertar año, mes, día, hora, minuto y segundo para obtener: `&cutv=2019-11-26T22:00:32`. Si la entrada M3U tiene un modo de catchup 'default' o 'append' y se indica una etiqueta 'catchup-source' en la entrada M3U, este ajuste se ignora."
 
 #. help: Catchup - catchupDays
 msgctxt "#30703"
 msgid "A number of days into the past in which it is possible to catchup on a programme. Can be overidden in an M3U entry using a 'catchup-days' tag."
-msgstr "Número de días en el pasado en los que es posible hacer catchup de un programa. Puede sobrescribirse en una entrada M3U utilizando una etiqueta \"catchup-days\"."
+msgstr "Número de días hacia atrás en los que es posible hacer catchup de un programa. Se puede sobrescribir en una entrada M3U con una etiqueta 'catchup-days'."
 
 #. help: Catchup - allChannelsCatchupMode
 msgctxt "#30704"
 msgid "If enabled it is assumed that channels support catchup using the selected catchup mode while also obeying the override mode. If required the 'Query format string' and 'Catchup window' number of days will come from the addon settings. If this option is disabled then an M3U entry must have at least a 'catchup=' tag to enable catchup. The options for how to build the catch URL are: [B]Disabled[/B] - Do not assume all channel support catchup; [B]Default[/B] - Use catchup source as the full catchup URL, if there is no catchup source use Append mode; [B]Append[/B] - Append the catchup source to the channel URL, if there is no catchup source using the 'Query format string'; [B]Shift (SIPTV)[/B] - Append the standard SIPTV catchup string to the channel URL; [B]Flussonic[/B] - Build a flussonic URL from the channel URL; [B]Xtream codes[/B] - Build an Xtream codes URL from the channel URL."
-msgstr "Si se activa, se asume que los canales soportan catchup utilizando el modo catchup seleccionado mientras que también obedecen el modo de anulación. Si es necesario, la 'Cadena con formato de consulta' y el número de días de la 'Ventana de catchup' provendrán de la configuración del complemento. Si esta opción está desactivada, una entrada M3U debe tener al menos una etiqueta 'catchup=' para activar el catchup. Las opciones para construir la URL de catchup son: [B]Desactivado[/B] - No asumir que todos los canales soportan catchup; [B]Predefinido[/B] - Usar la fuente de catchup como la URL completa de catchup, si no hay fuente de catchup usa el modo Añadir; [B]Añadir[/B] - Añade la fuente de catchup a la URL del canal, si no hay fuente de catchup usa la 'Cadena de formato de consulta'; [B]Shift (SIPTV)[/B] - Añade la cadena de captura estándar SIPTV a la URL del canal; [B]Flussonic[/B] - Crea una URL flussonic a partir de la URL del canal; [B]Xtream codes[/B] - Crea una URL Xtream codes a partir de la URL del canal."
+msgstr "Si se activa, se asume que los canales soportan catchup utilizando el modo catchup seleccionado mientras que también obedecen el modo de anulación. Si es necesario, la 'Cadena con formato de consulta' y el número de días de la 'Ventana de catchup' provendrán de la configuración del Addon. Si esta opción está desactivada, una entrada M3U debe tener al menos una etiqueta 'catchup=' para activar el catchup. Las opciones para construir la URL de catchup son: [B]Desactivado[/B] - No asumir que todos los canales soportan catchup; [B]Predefinido[/B] - Usar la fuente de catchup como la URL completa de catchup, si no hay fuente de catchup usa el modo Añadir; [B]Añadir[/B] - Añade la fuente de catchup a la URL del canal, si no hay fuente de catchup usa la 'Cadena de formato de consulta'; [B]Shift (SIPTV)[/B] - Añade la cadena de captura estándar SIPTV a la URL del canal; [B]Flussonic[/B] - Crea una URL flussonic a partir de la URL del canal; [B]Xtream codes[/B] - Crea una URL Xtream codes a partir de la URL del canal."
 
 #. help: Catchup - catchupPlayEpgAsLive
 msgctxt "#30705"
 msgid "When disabled any catchup programme from the past will be played like a video (bounded by start and end times). If enabled, it will instead act like a live stream with timeshift, also allowing the ability to skip back and forward programmes. Note that the only effect this option has on streams that do not support timeshifting is whether or not to apply the before/after buffer."
-msgstr "Si se desactiva, cualquier programa de catchup del pasado se reproducirá como un vídeo (limitado por las horas de inicio y fin). Si se activa, actuará como una emisión en directo con timeshift, permitiendo también saltar hacia atrás y hacia delante en los programas. Tenga en cuenta que el único efecto que tiene esta opción en las emisiones que no admiten timeshifting es si se aplica o no el búfer antes/después."
+msgstr "Si se desactiva, cualquier programa de catchup del pasado se reproducirá como un vídeo (limitado por las horas de inicio y fin). Si se activa, actuará como una emisión en directo con timeshift, permitiendo también saltar hacia atrás y hacia delante en los programas. Hay que tener en cuenta que el único efecto que tiene esta opción en las emisiones que no admiten timeshifting es si se aplica o no el búfer antes/después."
 
 #. help: Catchup - catchupWatchEpgBeginBuffer
 msgctxt "#30706"
@@ -1063,7 +1073,7 @@ msgstr "Establece el ámbito para anular el modo catchup. Las opciones son: [B]s
 #. help: Catchup - catchupCorrection
 msgctxt "#30710"
 msgid "Adjust the time used for catchup stream URL generation by this value, from -12 hours to +14 hours. Useful for catchup streams which are geo mis-matched to the wrong time. Note that this value can be overridden by values in the M3U file."
-msgstr "Ajustar la hora utilizada para la generación de la URL de la transmisión de catchup con este valor, de -12 horas a +14 horas. Útil para transmisiones de catchup que no coinciden geográficamente con la hora correcta. Tenga en cuenta que este valor puede ser anulado por los valores en el archivo M3U."
+msgstr "Ajustar la hora utilizada para la generación de la URL de la transmisión de catchup con este valor, de -12 horas a +14 horas. Útil para transmisiones de catchup que no coinciden geográficamente con la hora correcta. Hay que tener en cuenta que este valor puede ser anulado por los valores en el archivo M3U."
 
 # empty strings from id 30710 to 307019
 #. help info - Timeshift
@@ -1080,7 +1090,7 @@ msgstr "Activar la función timeshift."
 #. help: Timeshift - timeshiftEnabledHttp
 msgctxt "#30722"
 msgid "Enable the timeshift feature for HTTP based streams. Will only apply to streams that do not select a specific inputstream addon for playback. . The inputstream.ffmpegdirect addon will be used for timeshift."
-msgstr "Activar la función timeshift para transmisiones basadas en HTTP. Sólo se aplicará a las transmisiones que no seleccionen un complemento inputstream específico para la reproducción. . El complemento inputstream.ffmpegdirect se utilizará para timeshift."
+msgstr "Activar la función timeshift para transmisiones basadas en HTTP. Sólo se aplicará a las transmisiones que no seleccionen un Addon inputstream específico para la reproducción. . El Addon inputstream.ffmpegdirect se utilizará para timeshift."
 
 #. help: Timeshift - timeshiftFFmpegdirectSettings
 msgctxt "#30723"
@@ -1090,17 +1100,17 @@ msgstr "Abrir el diálogo de configuración de inputstream.ffmpegdirect para mod
 #. help: Timeshift - timeshiftEnabledCustom
 msgctxt "#30724"
 msgid "If a stream_mode property is not specified along with an inputstream.ffmpegdirect property always add it for any supported stream types. Note that this setting has no effect on catchup VOD streams that are not live."
-msgstr "Si no se especifica una propiedad stream_mode junto con una propiedad inputstream.ffmpegdirect, añádala siempre para cualquier tipo de transmisión compatible. Tenga en cuenta que este ajuste no tiene ningún efecto en las transmisiones de catchup VOD que no son en directo."
+msgstr "Si no se especifica una propiedad stream_mode junto con una propiedad inputstream.ffmpegdirect, añádala siempre para cualquier tipo de transmisión compatible. Hay que tener en cuenta que este ajuste no tiene ningún efecto en las transmisiones de catchup VOD que no son en directo."
 
 #. help: Timeshift - timeshiftEnabledAll
 msgctxt "#30725"
 msgid "Enable the timeshift feature for all streams. Will only apply to streams that do not select a specific inputstream addon for playback. The inputstream.ffmpegdirect addon will be used for timeshift."
-msgstr "Activar la función Timeshift para todas las transmisiones. Sólo se aplicará a las transmisiones que no seleccionen un complemento inputstream específico para la reproducción. El complemento inputstream.ffmpegdirect se utilizará para Timeshift."
+msgstr "Activar la función Timeshift para todas las transmisiones. Sólo se aplicará a las transmisiones que no seleccionen un Addon inputstream específico para la reproducción. El Addon inputstream.ffmpegdirect se utilizará para Timeshift."
 
 #. help: Timeshift - timeshiftEnabledUdp
 msgctxt "#30726"
 msgid "Enable the timeshift feature for UDP based streams. Will only apply to streams that do not select a specific inputstream addon for playback. The inputstream.ffmpegdirect addon will be used for timeshift."
-msgstr "Activar la función timeshift para transmisiones basadas en UDP. Sólo se aplicará a las transmisiones que no seleccionen un complemento inputstream específico para la reproducción. El complemento inputstream.ffmpegdirect se utilizará para timeshift."
+msgstr "Activar la función timeshift para transmisiones basadas en UDP. Sólo se aplicará a las transmisiones que no seleccionen un Addon inputstream específico para la reproducción. El Addon inputstream.ffmpegdirect se utilizará para timeshift."
 
 # empty strings from id 30727 to 30739
 #. help info - Other categories continued
@@ -1112,12 +1122,12 @@ msgstr "Si se proporciona, este valor se utilizará como nombre del proveedor si
 #. help: General - enableProviderMappings
 msgctxt "#30741"
 msgid "If enabled any provider name read from the M3U or the default provider name will be used to read further metadata from the mapping file. The metadata includes custom name, type, icon path, country and language."
-msgstr "Si se activa, cualquier nombre de proveedor leído del M3U o el nombre de proveedor predeterminado se utilizará para leer más metadatos del archivo de asignación. Los metadatos incluyen el nombre personalizado, el tipo, la ruta del icono, el país y el idioma."
+msgstr "Si se activa, cualquier nombre de proveedor leído del M3U o el nombre de proveedor por defecto se utilizará para leer más metadatos del archivo de asignación. Los metadatos incluyen el nombre personalizado, el tipo, la ruta del icono, el país y el idioma."
 
 #. help: General - providerMappingFile
 msgctxt "#30742"
 msgid "The config file to map provider names received from the M3U or the default provider name to custom name, icons etc. The default file is [I]providerMappings.xml[/I]."
-msgstr "El archivo de configuración para asignar nombres de proveedores recibidos del M3U o el nombre de proveedor predeterminado a nombre personalizado, iconos, etc. El archivo por defecto es [I]providerMappings.xml[/I]."
+msgstr "El archivo de configuración para asignar nombres de proveedores recibidos del M3U o el nombre de proveedor por defecto a nombre personalizado, iconos, etc. El archivo por defecto es [I]providerMappings.xml[/I]."
 
 #. help: Groups - groups
 msgctxt "#30743"
@@ -1134,7 +1144,7 @@ msgstr "Recarga los canales y la EPG unos segundos despues de un cambio en los a
 #. help-category: Media
 msgctxt "#30800"
 msgid "Settings related to VOD media."
-msgstr "Ajustes relacionados con los medios VOD."
+msgstr "Ajustes relacionados con los contenido VOD."
 
 #. help: Media - mediaGroupByTitle
 msgctxt "#30801"
@@ -1154,22 +1164,22 @@ msgstr "Anteponer al título los números de temporada y episodio."
 #. help: Media - mediaVODAsRecordings
 msgctxt "#30804"
 msgid "Show VOD as recordings if enabled. If disabled only M3U entries with media attributes will be shown as recordings."
-msgstr "Mostrar VOD como grabaciones si está activado. Si se desactiva, sólo se mostrarán como grabaciones las entradas M3U con atributos de medios."
+msgstr "Mostrar VOD como grabaciones si está activado. Si se desactiva, sólo se mostrarán como grabaciones las entradas M3U con atributos de contenido."
 
 #. label: Media - mediaEnabled
 msgctxt "#30805"
 msgid "If enabled, all IPTV media entries can be shown as PVR recordings. Otherwise, they appear as regular PVR channels."
-msgstr "Si está activada, todas las entradas de medios IPTV pueden mostrarse como grabaciones PVR. De lo contrario, aparecerán como canales PVR normales."
+msgstr "Si está activada, todas las entradas de contenido IPTV pueden mostrarse como grabaciones PVR. De lo contrario, aparecerán como canales PVR normales."
 
 #. label: Media - mediaM3UGroupPath
 msgctxt "#30806"
 msgid "Select how to use the M3U group title in the path. Note that it will only be used if a single group name is provided. The options are: [B]Never[/B] - Never use it; [B]Always append[/B] - Always append it; [B]When no media-dir is present[/B] - Only use the group title of the M3U when no media-dir is provided."
-msgstr "Seleccionar cómo utilizar el título del grupo M3U en la ruta. Ten en cuenta que sólo se utilizará si se proporciona un único nombre de grupo. Las opciones son: [B]Nunca[/B] - No utilizarlo nunca; [B]Añadir siempre[/B] - Añadirlo siempre; [B]Cuando no hay directorio de medios[/B] - Utilizar sólo el título de grupo del M3U cuando no se proporciona ningún directorio de medios."
+msgstr "Seleccionar cómo usar el título del grupo M3U en la ruta. Hay que tener en cuenta que solo se usará si se indica un único nombre de grupo. Las opciones son: [B]Nunca[/B] - No usarlo nunca; [B]Añadir siempre[/B] - Añadirlo siempre; [B]Cuando no hay directorio de contenido[/B] - Usar el título de grupo del M3U solo cuando no se indica ningún directorio de contenido."
 
 #. label: Media - mediaForcePlaylist
 msgctxt "#30806"
 msgid "Force the full playlist to be media, regardless of what tags are present.  Since the introduction of multiple instances for PVR add-ons this option can be useful."
-msgstr "Forzar que la lista de reproducción completa sea un medio, independientemente de las etiquetas presentes.  Desde la introducción de múltiples instancias para los complementos PVR, esta opción puede ser útil."
+msgstr "Forzar que toda la lista de reproducción sea contenido, independientemente de las etiquetas presentes.  Desde la introducción de varias instancias para los Addons PVR, esta opción puede ser útil."
 
 #~ msgctxt "#30601"
 #~ msgid "Select where to find the M3U resource. The options are: [B]Local path[/B] - A path to an M3U file whether it be on the device or the local network; [B]Remote path[/B] - A URL specifying the location of the M3U file."

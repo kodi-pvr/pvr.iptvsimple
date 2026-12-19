@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-11-30 20:27+0000\n"
+"PO-Revision-Date: 2026-12-10 06:21+0000\n"
 "Last-Translator: Marek Adamski <fevbew@wp.pl>\n"
 "Language-Team: Polish <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-iptvsimple/pl_pl/>\n"
 "Language: pl_pl\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi PVR addon for IPTV support."
@@ -484,6 +484,11 @@ msgctxt "#30087"
 msgid "HLS"
 msgstr "HLS"
 
+#. label: General - xtreamBackupServers
+msgctxt "#30088"
+msgid "Backup servers"
+msgstr "Serwery zapasowe"
+
 # empty strings from id 30075 to 30099
 #. label-category: catchup
 #. label-group: Catchup - Catchup
@@ -903,6 +908,11 @@ msgstr "Jeśli wybraną lokalizacją jest [B]Logowanie do Xtream Codes[/B], to u
 msgctxt "#30633"
 msgid "The stream format to request for channels and catchup. [B]MPEG-TS[/B] is supported by most providers; [B]HLS[/B] may be needed if the provider does not allow MPEG-TS for the account."
 msgstr "Format strumienia używany do uzyskiwania dostępu do kanałów oraz funkcji catch-up. [B]MPEG-TS[/B] jest obsługiwany przez większość dostawców; [B]HLS[/B] może okazać się niezbędny, jeśli dostawca nie zezwala na korzystanie z formatu MPEG-TS w ramach danego konta."
+
+#. help: General - xtreamBackupServers
+msgctxt "#30634"
+msgid "Other server URLs for the same account given by the provider, separated by commas. If the server in use can't be reached, the first one that answers is used instead."
+msgstr "Inne adresy URL serwerów dla tego samego konta, udostępnione przez dostawcę i oddzielone przecinkami. Jeśli używany serwer jest niedostępny, wykorzystany zostanie pierwszy z pozostałych, który odpowie."
 
 # empty strings from id 30627 to 30639
 #. help info - Channel Logos
