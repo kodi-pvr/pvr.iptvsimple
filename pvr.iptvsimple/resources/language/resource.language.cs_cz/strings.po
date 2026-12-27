@@ -5,17 +5,17 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-11-02 18:30+0000\n"
-"Last-Translator: Michal Várady <miko.vaji@gmail.com>\n"
+"PO-Revision-Date: 2026-12-26 13:30+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
 "Language-Team: Czech <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-iptvsimple/cs_cz/>\n"
 "Language: cs_cz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi PVR addon for IPTV support."
@@ -452,37 +452,42 @@ msgstr "Interval kontroly"
 #. label-option: General - m3uPathType
 msgctxt "#30081"
 msgid "Xtream Codes login"
-msgstr ""
+msgstr "Přihlášení Xtream Codes"
 
 #. label: General - xtreamServer
 msgctxt "#30082"
 msgid "Server URL"
-msgstr ""
+msgstr "URL serveru"
 
 #. label: General - xtreamUsername
 msgctxt "#30083"
 msgid "Username"
-msgstr ""
+msgstr "Uživatelské jméno"
 
 #. label: General - xtreamPassword
 msgctxt "#30084"
 msgid "Password"
-msgstr ""
+msgstr "Heslo"
 
 #. label: General - xtreamStreamFormat
 msgctxt "#30085"
 msgid "Stream format"
-msgstr ""
+msgstr "Formát streamu"
 
 #. label-option: General - xtreamStreamFormat
 msgctxt "#30086"
 msgid "MPEG-TS"
-msgstr ""
+msgstr "MPEG-TS"
 
 #. label-option: General - xtreamStreamFormat
 msgctxt "#30087"
 msgid "HLS"
-msgstr ""
+msgstr "HLS"
+
+#. label: General - xtreamBackupServers
+msgctxt "#30088"
+msgid "Backup servers"
+msgstr "Záložní servery"
 
 # empty strings from id 30075 to 30099
 #. label-category: catchup
@@ -734,7 +739,7 @@ msgstr "Obecná nastavení potřebná pro fungování doplňku."
 #. help: General - m3uPathType
 msgctxt "#30601"
 msgid "Select where to find the M3U resource. The options are: [B]Local path[/B] - A path to an M3U file whether it be on the device or the local network; [B]Remote path[/B] - A URL specifying the location of the M3U file; [B]Xtream Codes login[/B] - Load the live channels of an Xtream Codes account using its server URL, username and password. Xtream Codes channels are handled as an M3U playlist, so settings that mention M3U apply to them too."
-msgstr ""
+msgstr "Vyberte, kde se má zdroj M3U nacházet. Na výběr jsou tyto možnosti: [B]Místní cesta[/B] – cesta k souboru M3U v zařízení nebo v místní síti; [B]Vzdálená cesta[/B] – adresa URL určující umístění souboru M3U; [B]Přihlášení Xtream Codes[/B] – načte živé kanály účtu Xtream Codes pomocí adresy URL serveru, uživatelského jména a hesla. S kanály Xtream Codes se zachází jako se seznamem M3U, takže se na ně vztahují také nastavení, která zmiňují M3U."
 
 #. help: General - m3uPath
 msgctxt "#30602"
@@ -888,22 +893,27 @@ msgstr "Doba čekání mezi pokusy při kontrole platného souboru M3U. Platný 
 #. help: General - xtreamServer
 msgctxt "#30630"
 msgid "If location is [B]Xtream Codes login[/B] this setting must contain the server URL given by the provider, e.g. http://example.com:8080."
-msgstr ""
+msgstr "Pokud je umístění [B]Přihlášení Xtream Codes[/B], musí toto nastavení obsahovat adresu URL serveru od poskytovatele, např. http://example.com:8080."
 
 #. help: General - xtreamUsername
 msgctxt "#30631"
 msgid "If location is [B]Xtream Codes login[/B] this setting must contain the account username."
-msgstr ""
+msgstr "Pokud je umístění [B]Přihlášení Xtream Codes[/B], musí toto nastavení obsahovat uživatelské jméno účtu."
 
 #. help: General - xtreamPassword
 msgctxt "#30632"
 msgid "If location is [B]Xtream Codes login[/B] this setting must contain the account password."
-msgstr ""
+msgstr "Pokud je umístění [B]Přihlášení Xtream Codes[/B], musí toto nastavení obsahovat heslo účtu."
 
 #. help: General - xtreamStreamFormat
 msgctxt "#30633"
 msgid "The stream format to request for channels and catchup. [B]MPEG-TS[/B] is supported by most providers; [B]HLS[/B] may be needed if the provider does not allow MPEG-TS for the account."
-msgstr ""
+msgstr "Formát streamu požadovaný pro kanály a zpětné zhlédnutí. Většina poskytovatelů podporuje [B]MPEG-TS[/B]; pokud poskytovatel pro daný účet MPEG-TS nepovoluje, může být nutné použít [B]HLS[/B]."
+
+#. help: General - xtreamBackupServers
+msgctxt "#30634"
+msgid "Other server URLs for the same account given by the provider, separated by commas. If the server in use can't be reached, the first one that answers is used instead."
+msgstr "Další adresy URL serverů, které poskytovatel určil pro stejný účet, oddělené čárkami. Pokud používaný server není dostupný, použije se místo něj první server, který odpoví."
 
 # empty strings from id 30627 to 30639
 #. help info - Channel Logos

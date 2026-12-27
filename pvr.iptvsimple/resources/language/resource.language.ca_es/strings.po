@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-09 08:17+0000\n"
+"PO-Revision-Date: 2026-12-15 08:28+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-iptvsimple/ca_es/>\n"
 "Language: ca_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi PVR addon for IPTV support."
@@ -484,6 +484,11 @@ msgctxt "#30087"
 msgid "HLS"
 msgstr "HLS"
 
+#. label: General - xtreamBackupServers
+msgctxt "#30088"
+msgid "Backup servers"
+msgstr "Servidors de reserva"
+
 # empty strings from id 30075 to 30099
 #. label-category: catchup
 #. label-group: Catchup - Catchup
@@ -904,6 +909,11 @@ msgstr "Si la ubicació és [B]Inici de sessió de Xtream Codes[/B], aquest par�
 msgctxt "#30633"
 msgid "The stream format to request for channels and catchup. [B]MPEG-TS[/B] is supported by most providers; [B]HLS[/B] may be needed if the provider does not allow MPEG-TS for the account."
 msgstr "El format de la transmissió que es demana per als canals i el catchup. [B]MPEG-TS[/B] és compatible amb la majoria de proveïdors; [B]HLS[/B] pot ser necessari si el proveïdor no permet MPEG-TS per al compte."
+
+#. help: General - xtreamBackupServers
+msgctxt "#30634"
+msgid "Other server URLs for the same account given by the provider, separated by commas. If the server in use can't be reached, the first one that answers is used instead."
+msgstr "Altres adreces URL de servidor del mateix compte, proporcionades pel proveïdor i separades per comes. Si no es pot accedir al servidor en ús, s'utilitza el primer que respongui."
 
 # empty strings from id 30627 to 30639
 #. help info - Channel Logos
